@@ -86,6 +86,48 @@
   - openalex
   plugin: sources.py
   file: sources-synced.yaml
+- type: conference
+  title: 'Beyond Monte Carlo: Improved Wafer Acceptance Test (WAT) Limit Setting via
+    Correlation-Aware Synthetic Data Generation'
+  authors:
+  - M. Nigh
+  - A. Fowler
+  - G. Geppert
+  - C.-Y. Chang
+  - J. Carulli
+  - Y. Makris
+  publisher: IEEE International Test Conference (ITC)
+  date: '2026-01-01'
+  link: https://doi.org/10.1109/itc64303.2026.00009
+  doi: 10.1109/itc64303.2026.00009
+  buttons:
+  - type: doi
+    link: https://doi.org/10.1109/itc64303.2026.00009
+  tags:
+  - conference
+  sync:
+  - openalex
+  - google-scholar
+  plugin: sources.py
+  file: sources-synced.yaml
+- type: journal
+  title: 'DNA CODEC: compressed obfuscated DNA encoding in cells for secure in vivo
+    data storage'
+  authors:
+  - T. Kang
+  - Z. Zhou
+  - S. Mohammed
+  - Y. Makris
+  - L. Bleris
+  publisher: Nature Communications
+  date: '2026-01-01'
+  link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dUO4lKwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dUO4lKwAAAAJ:CdxZDUztZiMC
+  tags:
+  - journal
+  sync:
+  - google-scholar
+  plugin: sources.py
+  file: sources-synced.yaml
 - type: journal
   title: Battery safety and security for electric urban air mobility
   authors:
