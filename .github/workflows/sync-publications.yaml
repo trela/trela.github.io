@@ -59,6 +59,13 @@ jobs:
           SYNC_REPORT: ${{ runner.temp }}/sync-report.md
         run: python _cite/sync_publications.py
 
+      - name: Fetch publication abstracts
+        continue-on-error: true
+        run: python _cite/fetch_abstracts.py
+
+      - name: Assign publication slugs
+        run: python _cite/assign_slugs.py
+
       # the site renders _data/citations.yaml, so rebuild it in the same pull request
       - name: Rebuild citations
         run: python _cite/cite.py
@@ -71,5 +78,6 @@ jobs:
           body-path: ${{ runner.temp }}/sync-report.md
           commit-message: Add publications found by the monthly sync
           add-paths: |
+            _data/sources.yaml
             _data/sources-synced.yaml
             _data/citations.yaml

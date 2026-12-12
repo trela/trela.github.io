@@ -7,20 +7,21 @@
 {% else %}
   {% assign citation = include %}
 {% endif %}
+{% assign detail_link = citation.detail_url | default: citation.link %}
 
 <div class="citation-container">
   <div class="citation">
     {% if include.style == "rich" and citation.image %}
       <a
-        {% if citation.link %}
-          href="{{ citation.link | relative_url | uri_escape }}"
+        {% if detail_link %}
+          href="{{ detail_link | relative_url | xml_escape }}"
         {% endif %}
         class="citation-image"
-        aria-label="{{ citation.title | default: "citation link" | regex_strip }}"
+        aria-label="{{ citation.title | default: "citation link" | regex_strip | xml_escape }}"
       >
         <img
           src="{{ citation.image | relative_url | uri_escape }}"
-          alt="{{ citation.title | default: "citation image" | regex_strip }}"
+          alt="{{ citation.title | default: "citation image" | regex_strip | xml_escape }}"
           loading="lazy"
           {% include fallback.html %}
         >
@@ -35,14 +36,12 @@
       </span>
 
       <a
-        {% if citation.link %}
-          href="{{ citation.link | relative_url | xml_escape }}"
-          target="_blank"
-          rel="noopener"
+        {% if detail_link %}
+          href="{{ detail_link | relative_url | xml_escape }}"
         {% endif %}
         class="citation-title"
       >
-        {{ citation.title | default: "[no title info]" }}
+        {{ citation.title | default: "[no title info]" | xml_escape }}
       </a>
 
       {% if citation.authors.size > 0 %}
@@ -94,7 +93,9 @@
         {% endif %}
       </div>
 
+      {% assign citation_buttons = nil %}
       {% if include.style == "rich" %}
+        {% assign citation_buttons = citation.buttons %}
         {% if citation.description %}
           <div class="citation-description">
             {{
@@ -105,22 +106,11 @@
             }}
           </div>
         {% endif %}
+      {% endif %}
 
-        {% if citation.buttons.size > 0 %}
-          <div class="citation-buttons">
-            {% for button in citation.buttons %}
-              {%
-                include button.html
-                type=button.type
-                icon=button.icon
-                text=button.text
-                link=button.link
-                style="bare"
-              %}
-            {% endfor %}
-          </div>
-        {% endif %}
+      {% include citation-buttons.html buttons=citation_buttons source_link=citation.link source_label=citation.link_label %}
 
+      {% if include.style == "rich" %}
         {% if citation.tags.size > 0 or citation.repo %}
           {% include tags.html tags=citation.tags repo=citation.repo %}
         {% endif %}

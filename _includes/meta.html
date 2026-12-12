@@ -1,36 +1,35 @@
-{% assign filename = page.path | split: "/" | last %}
-{% if page.name and page.name != filename %}
-  {% assign title = page.name %}
-{% elsif page.title %}
-  {% assign title = page.title %}
+{% assign path = page.url | regex_replace: "/index[.]html$", "/" %}
+{% assign canonical = path | absolute_url %}
+{% assign title = page.title %}
+{% assign description = page.description | strip %}
+{% assign og_type = "website" %}
+
+{% if page.layout == "member" %}
+  {% assign title = page.name | default: title %}
+  {% assign og_type = "profile" %}
+  {% if description == "" %}
+    {% assign affiliation = page.affiliation | strip %}
+    {% capture description -%}
+      {{ title }}{% if affiliation != "" %}, {{ affiliation }}{% endif %}, TRELA Lab at UC San Diego.
+    {%- endcapture %}
+  {% endif %}
+{% elsif page.layout == "post" %}
+  {% assign og_type = "article" %}
+  {% if description == "" %}
+    {% assign description = page.excerpt | strip_html | normalize_whitespace | truncatewords: 28 %}
+  {% endif %}
+{% elsif page.layout == "paper" %}
+  {% assign og_type = "article" %}
+  {% assign paper = page.paper %}
+  {% assign abstract_text = paper.abstract | strip %}
+{% endif %}
+
+{% if path == "/" or title == nil or title == "" %}
+  {% assign full_title = title | default: site.title %}
 {% else %}
-  {% assign title = nil %}
+  {% capture full_title %}{{ title }} | {{ site.title }}{% endcapture %}
 {% endif %}
-
-{% assign title = title | xml_escape %}
-
-{% assign fulltitle = "" | split: "," %}
-{% if title and title != "" %}
-  {% assign fulltitle = fulltitle | push: title %}
-{% endif %}
-{% if site.title and site.title != "" %}
-  {% assign fulltitle = fulltitle | push: site.title %}
-{% endif %}
-{% assign fulltitle = fulltitle | join: " | " %}
-
-{% assign subtitle = site.subtitle %}
-
-{% assign description = page.description | default: site.description %}
-{% if site.subtitle %}
-  {% capture description -%}
-    {{ site.subtitle }}. {{ description }}
-  {%- endcapture %}
-{% endif %}
-{% capture url -%}
-  {{ site.url }}{{ site.baseurl }}
-{%- endcapture %}
-
-{% assign description = description | xml_escape %}
+{% assign description = description | default: site.description %}
 
 {% assign png = "images/icon.png" | file_exists %}
 {% assign jpg = "images/icon.jpg" | file_exists %}
@@ -38,66 +37,162 @@
 
 {% assign jpg = "images/share.jpg" | file_exists %}
 {% assign png = "images/share.png" | file_exists %}
-{% assign share = jpg | default: png | relative_url %}
-
-{% assign published = page.date | date_to_xmlschema %}
-{% assign updated = page.last_modified_at | date_to_xmlschema %}
-
-{% assign feed = "feed.xml" | absolute_url %}
+{% assign share = jpg | default: png | absolute_url %}
+{% assign share_alt = "TRELA logo with a handshake and chip, and the text ‘TRELA / Trusted and RELiable Architectures Lab / UC San Diego’" %}
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ full_title | xml_escape }}</title>
+<link rel="icon" href="{{ icon | xml_escape }}">
+<meta name="title" content="{{ full_title | xml_escape }}">
+<meta name="description" content="{{ description | xml_escape }}">
 
-<title>{{ fulltitle }}</title>
+{% if site.preview or page.noindex %}
+  <meta name="robots" content="noindex">
+{% else %}
+  <link rel="canonical" href="{{ canonical | xml_escape }}">
+  <meta property="og:url" content="{{ canonical | xml_escape }}">
+  <meta name="twitter:url" content="{{ canonical | xml_escape }}">
+{% endif %}
 
-<link rel="icon" href="{{ icon }}">
-
-<meta name="title" content="{{ title }}">
-<meta name="description" content="{{ description }}">
-
-<meta property="og:title" content="{{ title }}">
-<meta property="og:site_title" content="{{ site.title | xml_escape }}">
-<meta property="og:description" content="{{ description }}">
-<meta property="og:url" content="{{ url }}">
-<meta property="og:image" content="{{ share }}">
+<meta property="og:type" content="{{ og_type }}">
+<meta property="og:site_name" content="{{ site.title | xml_escape }}">
+<meta property="og:title" content="{{ full_title | xml_escape }}">
+<meta property="og:description" content="{{ description | xml_escape }}">
+<meta property="og:image" content="{{ share | xml_escape }}">
+<meta property="og:image:alt" content="{{ share_alt | xml_escape }}">
 <meta property="og:locale" content="en_US">
 
-<meta property="twitter:title" content="{{ title }}">
-<meta property="twitter:description" content="{{ description }}">
-<meta property="twitter:url" content="{{ url }}">
-<meta property="twitter:card" content="summary_large_image">
-<meta property="twitter:image" content="{{ share }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ full_title | xml_escape }}">
+<meta name="twitter:description" content="{{ description | xml_escape }}">
+<meta name="twitter:image" content="{{ share | xml_escape }}">
+<meta name="twitter:image:alt" content="{{ share_alt | xml_escape }}">
 
 {% if page.author %}
   <meta name="author" content="{{ page.author | xml_escape }}">
-  <meta property="og:type" content="article">
-  <meta property="og:updated_time" content="{{ updated }}">
-  <meta property="article:published_time" content="{{ published }}">
-  <meta property="article:modified_time" content="{{ updated }}">
-  <meta name="revised" content="{{ updated }}">
-{% else %}
-  <meta property="og:type" content="website">
+{% endif %}
+{% if page.layout == "post" %}
+  <meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}">
+  {% assign updated = page.last_modified_at | date_to_xmlschema %}
+  {% if updated and updated != "" %}
+    <meta property="og:updated_time" content="{{ updated }}">
+    <meta property="article:modified_time" content="{{ updated }}">
+    <meta name="revised" content="{{ updated }}">
+  {% endif %}
 {% endif %}
 
-<script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    {% if page.author %}
-      "@type": "BlogPosting",
-      "author": { "@type": "Person", "name": "{{ title }}" },
-      "datePublished": "{{ published }}",
-      "dateModified": "{{ updated }}",
-    {% else %}
-      "@type": "WebSite",
+{% if page.layout == "paper" %}
+  <meta name="citation_title" content="{{ title | xml_escape }}">
+  {% if abstract_text != "" %}
+    <meta name="citation_abstract" content="{{ paper.abstract | xml_escape }}">
+  {% endif %}
+  {% for author in page.authors %}
+    <meta name="citation_author" content="{{ author.name | xml_escape }}">
+  {% endfor %}
+  {% if page.year %}
+    <meta name="citation_publication_date" content="{{ page.year }}">
+  {% endif %}
+  {% if paper.publisher and paper.publisher != "" %}
+    {% if paper.type == "journal" %}
+      <meta name="citation_journal_title" content="{{ paper.publisher | xml_escape }}">
+    {% elsif paper.type == "conference" or paper.type == "workshop" %}
+      <meta name="citation_conference_title" content="{{ paper.publisher | xml_escape }}">
     {% endif %}
-    "name": "{{ title }}",
-    "description": "{{ description }}",
-    "headline": "{{ title }}",
-    "publisher": {
-      "@type": "Organization",
-      "logo": { "@type": "ImageObject", "url": "{{ icon }}" }
-    },
-    "url": "{{ url }}"
-  }
-</script>
+  {% endif %}
+  {% if paper.doi and paper.doi != "" %}
+    <meta name="citation_doi" content="{{ paper.doi | xml_escape }}">
+  {% endif %}
+  {% assign pdf = paper.buttons | where_exp: "button", "button.type == 'pdf' and button.link and button.link != ''" | first %}
+  {% if pdf %}
+    <meta name="citation_pdf_url" content="{{ pdf.link | absolute_url | xml_escape }}">
+  {% endif %}
+{% endif %}
 
-<link rel="alternate" type="application/rss+xml" href="{{ feed }}">
+{% unless site.preview or page.noindex %}
+  {% assign lab_id = site.url | append: "/#lab" %}
+  {% assign logo = site.logo | absolute_url %}
+  {% capture structured_data %}
+    {
+      "@context": "https://schema.org",
+      {% if path == "/" %}
+        "@type": "ResearchOrganization",
+        "@id": {{ lab_id | jsonify }},
+        "name": {{ site.subtitle | jsonify }},
+        "alternateName": {{ site.title | jsonify }},
+        "logo": {{ logo | jsonify }},
+        "parentOrganization": {
+          "@type": "CollegeOrUniversity",
+          "name": "University of California, San Diego"
+        },
+      {% elsif page.layout == "member" %}
+        {% assign profile_keys = "website,linkedin,github,google-scholar,orcid" | split: "," %}
+        {% assign separator = "" %}
+        {% capture profiles -%}
+          {%- for key in profile_keys -%}
+            {%- assign value = page.links[key] | strip -%}
+            {%- if value == "" -%}
+              {%- continue -%}
+            {%- endif -%}
+            {%- assign prefix = value | regex_scan: "^https?://" -%}
+            {%- if prefix == nil or prefix == "" -%}
+              {%- assign pattern = site.data.types[key].link -%}
+              {%- unless pattern -%}
+                {%- continue -%}
+              {%- endunless -%}
+              {%- assign value = pattern | replace: "$VALUE", value -%}
+            {%- endif -%}
+            {{- separator -}}{{- value | jsonify -}}
+            {%- assign separator = ", " -%}
+          {%- endfor -%}
+        {%- endcapture %}
+        "@type": "Person",
+        "@id": {{ canonical | append: "#person" | jsonify }},
+        "name": {{ title | jsonify }},
+        "memberOf": { "@id": {{ lab_id | jsonify }} },
+        {% if page.description and page.description != "" %}
+          "description": {{ page.description | jsonify }},
+        {% endif %}
+        {% if page.image and page.image != "" %}
+          "image": {{ page.image | absolute_url | jsonify }},
+        {% endif %}
+        {% if profiles != "" %}
+          "sameAs": [{{ profiles }}],
+        {% endif %}
+      {% elsif page.layout == "paper" %}
+        "@type": "ScholarlyArticle",
+        "name": {{ title | jsonify }},
+        {% if abstract_text != "" %}
+          "abstract": {{ paper.abstract | jsonify }},
+          "description": {{ description | jsonify }},
+        {% endif %}
+        "author": [
+          {% for author in page.authors %}
+            { "@type": "Person", "name": {{ author.name | jsonify }} }{% unless forloop.last %},{% endunless %}
+          {% endfor %}
+        ],
+        {% if page.year %}
+          "datePublished": {{ page.year | jsonify }},
+        {% endif %}
+        {% if paper.publisher and paper.publisher != "" %}
+          {% if paper.type == "journal" %}
+            "isPartOf": { "@type": "Periodical", "name": {{ paper.publisher | jsonify }} },
+          {% else %}
+            "isPartOf": {{ paper.publisher | jsonify }},
+          {% endif %}
+        {% endif %}
+        {% if paper.doi and paper.doi != "" %}
+          "identifier": { "@type": "PropertyValue", "propertyID": "DOI", "value": {{ paper.doi | jsonify }} },
+          "sameAs": {{ paper.doi | prepend: "https://doi.org/" | jsonify }},
+        {% endif %}
+      {% else %}
+        "@type": "WebSite",
+        "name": {{ title | default: site.title | jsonify }},
+        "logo": {{ logo | jsonify }},
+      {% endif %}
+      "url": {{ canonical | jsonify }}
+    }
+  {% endcapture %}
+  <script type="application/ld+json">{{ structured_data | replace: "<", '\u003c' }}</script>
+{% endunless %}
+
+<link rel="alternate" type="application/rss+xml" href="{{ 'feed.xml' | absolute_url | xml_escape }}">

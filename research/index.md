@@ -1,5 +1,6 @@
 ---
 title: Research
+description: Explore how TRELA combines machine learning, statistical analysis, and hardware design to make chips more trustworthy.
 nav:
   order: 1
   tooltip: Research thrusts and projects

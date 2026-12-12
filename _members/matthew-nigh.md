@@ -12,7 +12,7 @@ links:
   # handles or full URLs both work, e.g. linkedin: in/jdoe or https://www.linkedin.com/in/jdoe
   # google-scholar takes the user= part of your Scholar profile URL
   # email: name@ucsd.edu
-  # website: https://your-website.com
+  website: https://matthew-nigh.github.io/
   # github: your-github-username
   linkedin: https://www.linkedin.com/in/matthew-nigh/
   # google-scholar: your-scholar-id

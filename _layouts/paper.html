@@ -1,0 +1,56 @@
+---
+layout: default
+---
+
+{% assign paper = page.paper %}
+
+<p><a href="{{ '/publications/' | relative_url }}">Back to publications</a></p>
+
+<h1>{{ page.title | xml_escape }}</h1>
+
+{% if page.authors.size > 0 %}
+  <p>
+    {% for author in page.authors -%}
+      {% if author.url -%}
+        <a href="{{ author.url | relative_url | xml_escape }}">{{ author.name | xml_escape }}</a>
+      {%- else -%}
+        {{ author.name | xml_escape }}
+      {%- endif -%}
+      {%- unless forloop.last %}, {% endunless %}
+    {%- endfor %}
+  </p>
+{% endif %}
+
+{% assign venue = paper.publisher | strip %}
+<p>
+  {{ venue | xml_escape }}{% if page.year %}{% unless venue contains page.year %}{% if venue != "" %} · {% endif %}{{ page.year }}{% endunless %}{% endif %}
+  {% if paper.type %}
+    {% if venue != "" or page.year %} · {% endif %}
+    {{ site.data.types[paper.type].text | default: paper.type | xml_escape }}
+  {% endif %}
+</p>
+
+{% if paper.award %}
+  <p class="citation-award">{% include icon.html icon="fa-solid fa-trophy" %} {{ paper.award | xml_escape }}</p>
+{% endif %}
+
+{% if paper.doi %}
+  <p>DOI {{ paper.doi | xml_escape }}</p>
+{% endif %}
+
+{% if paper.link and paper.link != "" %}
+  <p><a href="{{ paper.link | relative_url | xml_escape }}">{{ paper.link_label }}</a></p>
+{% endif %}
+
+{% include citation-buttons.html buttons=paper.buttons skip_link=paper.link %}
+
+{% assign abstract_text = paper.abstract | strip %}
+{% if abstract_text != "" %}
+  <h2>Abstract</h2>
+  <p>{{ paper.abstract | xml_escape }}</p>
+  {% if paper.abstract_source and paper.abstract_source != "" %}
+    <p><small>Abstract source: {{ paper.abstract_source | xml_escape }}</small></p>
+  {% endif %}
+{% elsif paper.description %}
+  {{ paper.description | markdownify }}
+{% endif %}

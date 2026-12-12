@@ -1,5 +1,6 @@
 ---
 title: Join us
+description: Learn how prospective students and research collaborators can contact Prof. Yiorgos Makris at UC San Diego.
 nav:
   order: 5
   tooltip: Openings and contact

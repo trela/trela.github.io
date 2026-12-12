@@ -1,5 +1,6 @@
 ---
 title: News
+description: Follow TRELA's awards, new projects, papers, press coverage, and moments from lab life.
 nav:
   order: 4
   tooltip: Highlights, awards and lab life

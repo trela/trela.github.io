@@ -298,7 +298,9 @@ def main():
     if added and not args.dry_run:
         merged = sorted(synced + added, key=lambda e: -int(str(e["date"])[:4]))
         header = ("# Publications added automatically by _cite/sync_publications.py (reviewed through pull requests).\n"
-                  "# Edit entries freely: add code, dataset or model buttons as in sources.yaml.\n\n")
+                  "# Edit entries freely: add code, dataset or model buttons as in sources.yaml.\n"
+                  "# Optional slug field: pins the publication page URL.\n"
+                  "# Optional abstract fields: abstract (plain text) and abstract_source (where it came from).\n\n")
         SYNCED.write_text(header + yaml.dump(merged, sort_keys=False, allow_unicode=True, width=1000))
 
 
