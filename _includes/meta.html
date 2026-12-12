@@ -21,6 +21,7 @@
 {% elsif page.layout == "paper" %}
   {% assign og_type = "article" %}
   {% assign paper = page.paper %}
+  {% assign abstract_text = paper.abstract | strip %}
 {% endif %}
 
 {% if path == "/" or title == nil or title == "" %}
@@ -82,6 +83,9 @@
 
 {% if page.layout == "paper" %}
   <meta name="citation_title" content="{{ title | xml_escape }}">
+  {% if abstract_text != "" %}
+    <meta name="citation_abstract" content="{{ paper.abstract | xml_escape }}">
+  {% endif %}
   {% for author in page.authors %}
     <meta name="citation_author" content="{{ author.name | xml_escape }}">
   {% endfor %}
@@ -157,6 +161,10 @@
       {% elsif page.layout == "paper" %}
         "@type": "ScholarlyArticle",
         "name": {{ title | jsonify }},
+        {% if abstract_text != "" %}
+          "abstract": {{ paper.abstract | jsonify }},
+          "description": {{ description | jsonify }},
+        {% endif %}
         "author": [
           {% for author in page.authors %}
             { "@type": "Person", "name": {{ author.name | jsonify }} }{% unless forloop.last %},{% endunless %}

@@ -30,6 +30,8 @@ module Jekyll
         description = [byline, venue].reject(&:empty?).map do |part|
           part.delete_suffix(".") + "."
         end.join(" ")
+        abstract = paper["abstract"].to_s.split.join(" ")
+        description = abstract_description(abstract) unless abstract.empty?
 
         page = PageWithoutAFile.new(site, site.source, "publications/#{slug}", "index.html")
         # The last-modified plugin expects a source file when the sitemap reads this field.
@@ -49,6 +51,12 @@ module Jekyll
     end
 
     private
+
+    def abstract_description(abstract)
+      return abstract if abstract.length <= 160
+
+      (abstract[/\A.{1,159}(?= )/] || abstract[0, 159]) + "…"
+    end
 
     def paper_slug(paper, year)
       if paper.key?("slug")

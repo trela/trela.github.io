@@ -44,9 +44,13 @@ layout: default
 
 {% include citation-buttons.html buttons=paper.buttons skip_link=paper.link %}
 
-{% if paper.abstract and paper.abstract != "" %}
+{% assign abstract_text = paper.abstract | strip %}
+{% if abstract_text != "" %}
   <h2>Abstract</h2>
-  {{ paper.abstract | markdownify }}
+  <p>{{ paper.abstract | xml_escape }}</p>
+  {% if paper.abstract_source and paper.abstract_source != "" %}
+    <p><small>Abstract source: {{ paper.abstract_source | xml_escape }}</small></p>
+  {% endif %}
 {% elsif paper.description %}
   {{ paper.description | markdownify }}
 {% endif %}

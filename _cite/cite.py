@@ -41,6 +41,9 @@ for plugin in plugins:
     # get all data files to process with current plugin
     files = Path.cwd().glob(f"_data/{plugin.stem}*.*")
     files = list(filter(lambda p: p.suffix in [".yaml", ".yml", ".json"], files))
+    # glob order depends on the filesystem; sorting keeps it stable (sources-synced.yaml comes
+    # before sources.yaml and the generated citation order stays stable
+    files.sort(key=lambda p: p.name)
 
     log(f"Found {len(files)} {plugin.stem}* data file(s)", indent=1)
 

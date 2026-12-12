@@ -1,5 +1,6 @@
 # Publications added automatically by _cite/sync_publications.py (reviewed through pull requests).
 # Edit entries freely: add code, dataset or model buttons as in sources.yaml.
+# Optional abstract fields: abstract (plain text) and abstract_source (where it came from).
 
 - type: conference
   title: 'WALET: SHAP-Guided Classification of Wafer-Level E-Test Variability for Early Manufacturing Risk Detection'
@@ -20,6 +21,8 @@
   sync:
   - openalex
   - google-scholar
+  abstract: "Wafer-level variability has become a primary limiter of yield and a dominant driver of packaging scrap cost in advanced 3DIC systems. To enable early screening, we introduce WALET (Wafer-Level E-Test variability), a unified indicator derived from standardized electrical test parameters via geometric-mean aggregation, and define high- and low-variability wafers from the ±2σ WALET tails. Using inline metrology as predictors, we train an XGBoost classifier over 5,274 FinFET wafers and apply Shapley Additive exPlanations (SHAP) to obtain transparent feature attributions, highlighting dominant contributors across etch, critical-dimension, and device-uniformity monitors. SHAP-guided ±1σ perturbations of top-ranked inline parameters are further validated through k nearest neighbors within the production population, while SHAP-weighted Euclidean and Mahalanobis formulations quantify induced shifts in WALET. Positive SHAP-indicated perturbations consistently increase WALET and negative perturbations reduce it, demonstrating directional consistency with known process behavior. The proposed WALET-SHAP framework thus enables early identification of high-variability wafers and provides actionable guidance for inline process control and variability-aware wafer disposition in advanced nodes."
+  abstract_source: "OpenAlex"
 - type: conference
   title: Covert Information Leakage Via Hardware-Induced Spectral Shaping
   authors:
@@ -40,6 +43,8 @@
   sync:
   - openalex
   - google-scholar
+  abstract: "We introduce the Spectral Shaping Trojan, a novel hardware threat targeting wireless transmitters, with a focus on Orthogonal Frequency-Division Multiplexing (OFDM) systems. This Trojan remains hidden by exploiting design margins allowed by wireless standards, particularly in the spectral mask and Error Vector Magnitude (EVM). It induces minute, controlled spectral distortions that establish a covert channel indistinguishable from natural channel impairments by a conventional receiver. We detail the implementation of this attack on a Wireless Open-Access Research Platform (WARP) implementing the IEEE 802.11a/g/n standard and evaluate its performance under real-world conditions. Experimental results confirm that the Trojan preserves the integrity of the legitimate link, maintaining EVM and Packet Error Rate (PER) within standard limits for the intended receiver, while simultaneously leaking a nontrivial payload to a rogue receiver with reasonable Bit Error Rate (BER). The significance of this Trojan is underlined by its ability to evade not only typical compliance tests such as PER, EVM measurements, spectral mask compliance and spectral flatness, but also state-of-the-art Trojan detection methods based on supervised machine learning and channel gain estimation."
+  abstract_source: "OpenAlex"
 - type: journal
   title: Pulse-Shaping Hardware Trojan in Wireless Communication
   authors:
@@ -58,6 +63,8 @@
   - journal
   sync:
   - openalex
+  abstract: "Hardware Trojans are widely recognized as a credible security threat arising from the globalization of the integrated circuit (IC) supply chain. In this paper, we unveil a new vulnerability of this kind, the pulse-shaping Trojan, which establishes an unauthorized communication link through subtle variations of the pulse that carries the legitimately emitted symbols. The pulse-shaping Trojan operates within the constraints of the underlying communication protocol. The rogue information is carried along a (rogue) signal subspace that is approximately orthogonal to the legitimate pulse shape, and thus is imperceptible in the baseband-equivalent signal path of a legitimate receiver. We study the puls-shaping Trojan in the context of the 802.11b protocol, whose simplicity allows the key features of this new vulnerability to be elucidated. We highlight the imperceptibility and quality of payload delivery of this Trojan via two case studies. The efficacy and detectability of this new threat is compared against several previously reported hardware Trojans."
+  abstract_source: "OpenAlex"
 - type: conference
   title: 'STAMP: Semiconductor Tool-chain Attestation through Wafer-Level Machine Learning-based Process Monitoring'
   authors:
@@ -77,6 +84,8 @@
   - conference
   sync:
   - openalex
+  abstract: "We introduce a machine learning approach for distinguishing between wafers fabricated using a ratified chain of tools on a semiconductor manufacturing floor and unratified versions of the tool-chain based on metrology or wafer acceptance tests collected during manufacturing and testing. Our method exploits the systematic nature of process variation and captures the subtle causal relationships between tool exchanges and the resulting changes in physical dimensions or electrical characteristics of the silicon, which can then be used for enabling wafer-level tool-chain attestation. Effectiveness of our solution is demonstrated on a dataset of inline and e-test measurements from 7000 wafers fabricated with multiple tool-chain variants in a 12nm FinFET technology node."
+  abstract_source: "OpenAlex"
 - type: journal
   title: Battery safety and security for electric urban air mobility
   authors:
@@ -100,6 +109,8 @@
   sync:
   - openalex
   - google-scholar
+  abstract: "Electric urban air mobility (eUAM) offers a transformative path for low-emission, high-efficiency aerial transport. However, its reliance on high-performance batteries introduces unprecedented safety and cybersecurity challenges. Different from terrestrial systems, eUAM platforms operate under severe weight, thermal, and power constraints, where midair failure can be catastrophic. Batteries must simultaneously deliver high energy and power density, withstand extreme environments, and tolerate aggressive charging, all with minimal margin for error. This perspective identifies and analyzes the unique safety and security risks facing eUAM batteries, from thermal runaway and form-factor limitations to supply chain vulnerabilities and cyber-physical threats, such as firmware manipulation, electromagnetic interference, and battery management system attacks. We argue for a “safety and security by design” philosophy integrating materials innovation, secure system architectures, AI-driven diagnostics, and aviation-specific standards. Addressing these intertwined risks is essential for building airworthy, certifiable, and resilient battery systems that can enable the future of urban air mobility."
+  abstract_source: "OpenAlex"
 - type: journal
   title: 'Biosecurity Primitive: Polymerase X‐based Genetic Physical Unclonable Functions'
   authors:
@@ -123,6 +134,8 @@
   sync:
   - openalex
   - google-scholar
+  abstract: "A Physical Unclonable Function (PUF) is a security primitive that exploits inherent variations in manufacturing protocols to generate unique, random‐like identifiers. These identifiers are used for authentication and encryption purposes in hardware security applications in the semiconductor industry. Inspired by the success of silicon PUFs, herein it is leverage Terminal deoxynucleotidyl Transferase (TdT), a template‐independent polymerase belonging to the X‐family of DNA polymerases, to augment the intrinsic entropy generated during DNA lesion repair and rapidly produce genetic PUFs that satisfy the following properties: robustness (i.e., they repeatedly produce the same output), uniqueness (i.e., they do not coincide with any other identically produced PUF), and unclonability (i.e., they are virtually impossible to replicate). Furthermore, a post‐sequencing feature selection methodology based on logistic regression to facilitate PUF classification is developed. This experimental and computational pipeline drastically reduces production time and cost compared to conventional genetic barcoding without compromising the stringent PUF criteria of uniqueness and unclonability. This results provide novel insights into the function of TdT and represent a major step toward utilization of PUFs as a biosecurity primitive for cell line authentication and provenance attestation."
+  abstract_source: "Crossref"
 - type: conference
   title: An SMT-Based Method for Identifying State-Holding Elements in Extracted Netlists
   authors:
@@ -141,6 +154,8 @@
   sync:
   - openalex
   - google-scholar
+  abstract: "Hardware description language (HDL) netlists extracted from reverse-engineered integrated circuits (ICs) are described at the transistor level, thereby obscuring any internal sequential circuitry. Existing methods to extract sequential behavior from transistor-level netlists rely upon prior knowledge of the design, which may not be available. Toward identifying state-holding elements in an extracted netlist without help from any such information, we propose a new methodology which combines graph searching with satisfiability modulo theories (SMT) solving to detect and locate state-holding nets."
+  abstract_source: "OpenAlex"
 - type: conference
   title: 'Teaching Llamas to Test: A Language-Based Approach'
   authors:
@@ -158,6 +173,8 @@
   sync:
   - openalex
   - google-scholar
+  abstract: "We present a pilot study exploring whether Large Language Models (LLMs) can generate test vectors for stuck-at faults in gate-level combinational circuits. Unlike conventional ATPG, which relies on algorithmic Boolean reasoning, LLMs lack such capability. However, we hypothesize that a \"language of test\" exists, capable of capturing how input stimuli expose differences between fault-free and faulty netlist functionality -analogous to how natural language expresses meaning through symbol substitution. This stems from observing that netlists, like text, comprise functional paths of logic gates combining signals, akin to sentences combining words. To test this hypothesis, we generated 958K test vectors across 40K randomly generated combinational circuits, using fault-simulation results to fine-tune a 7 billion parameter Llama-2 model via Low-Rank Adaptation (LoRA), Supervised Fine-Tuning (SFT), and Group Relative Policy Optimization (GRPO) to mitigate hallucinations. On unseen netlists, the model generates test vectors for target faults with over 80% success—far exceeding random test generation. While only preliminary, these findings suggest LLMs can learn this \"language of test\" and aid test generation, warranting further research into training, fine-tuning, and prompt engineering to boost accuracy and utility."
+  abstract_source: "OpenAlex"
 - type: conference
   title: 'Unveiling the Mask: Trusted Semiconductor Manufacturing through Wafer-Level Mask-Set Attestation'
   authors:
@@ -179,6 +196,8 @@
   sync:
   - openalex
   - google-scholar
+  abstract: "We introduce machine learning-based solutions for differentiating wafers fabricated using trusted and untrusted mask-sets based on the typical metrology or wafer acceptance tests collected during semiconductor manufacturing and testing. Our methods leverage the systematic nature of process variation and capture the subtle causality between mask modifications and either physical dimensions or electrical characteristics of the produced silicon, which can then be used for the purpose of wafer-level mask-set attestation. Effectiveness of our solutions is demonstrated on a dataset of inline and e-test measurements from 8000 wafers fabricated with multiple variants of a mask-set in the GlobalFoundries 12LP FinFET technology node."
+  abstract_source: "OpenAlex"
 - type: conference
   title: Experimental Characterization and Empirical Beam Steering Analysis of a 28 GHz 1-Bit 8x8 RIS Reflectarray via Conductivity Pattern Modulation
   authors:
@@ -197,6 +216,8 @@
   - conference
   sync:
   - openalex
+  abstract: "This work investigates the beam steering capabilities of a small-to-medium-sized Reconfigurable Intelligent Surface (RIS) consisting of an 8×8 array of simplified 1-bit reflective unit cells operating at 28 GHz. Each unit cell is composed of two rectangular patches connected by a single PIN diode, forming a compact and fabrication-friendly design that omits vias and complex bias circuitry. The array is illuminated under normal incidence by a vertically oriented horn antenna, and various binary ON/OFF control patterns are applied to modulate the reflectivity states of the unit cells. The resulting far-field radiation patterns are measured experimentally to assess the extent to which the direction of the main lobe can be steered solely by modifying the conductivity pattern across the surface. Particular emphasis is placed on identifying empirical rules that relate the spatial geometry of the applied patterns to the observed beam direction. The results demonstrate that even modest-sized RIS arrays can achieve effective beam steering through appropriately structured binary control, offering insight into low-complexity RIS design strategies."
+  abstract_source: "OpenAlex"
 - type: conference
   title: 'The Pulse-Shaping Trojan: Refinements and New Results'
   authors:
@@ -212,3 +233,5 @@
   sync:
   - openalex
   - google-scholar
+  abstract: "Recently, an insidious wireless hardware vulnerability was revealed that surreptitiously exfiltrates information from a wireless node by manipulating a transmitter’s pulse-shaping filter. This paper introduces refinements and important new results for the pulse-shaping Trojan that further clarify its threat level and its clandestine nature. Error Vector Magnitude (EVM) is introduced as the metric for the distortion induced by this Trojan, replacing the inner product as a measure of the stealth of the rogue signaling. A Viterbi successive interference cancellation scheme is studied for the rogue receiver, to recover the rogue payload in the presence of the higher-power legitimate transmission. The differences and relative merits of the Viterbi receiver with respect to LMMSE interference cancellation is discussed in the context of Trojan signaling."
+  abstract_source: "OpenAlex"
