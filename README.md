@@ -57,16 +57,16 @@ Hand-written fields always override the automatic ones.
 
 ### Publication URLs
 
-Jekyll builds a page at `/publications/<slug>/` for every citation. The default slug starts with
-the normalized DOI, or the normalized title and year for a publication without a DOI. The prefix
-uses lowercase ASCII letters, digits, and hyphens and is limited to 80 characters. Every derived slug
-ends in a 12-character SHA-256 fingerprint of the DOI, title, year, type, and venue. This distinguishes
-records that share a DOI or title and keeps existing URLs stable as records are added or reordered.
+Every publication has a readable `slug` pinned in `_data/sources.yaml` or `_data/sources-synced.yaml`.
+It typically combines a venue short name, a two-digit year, and about three descriptive title words,
+as in `itc24-generation-evaluation-synthetic` and `/publications/itc26-beyond-monte-carlo/`.
+Patents use `patent-us<number>` or `patent-pct-us<digits>` before the title words. Venue short names
+are listed in `_data/venue-slugs.yaml`.
 
-To pin a URL, set `slug: your-slug` on the entry in `_data/sources.yaml` or `_data/sources-synced.yaml`.
-Use only lowercase letters, digits, and hyphens. The monthly sync and citation generator preserve
-this field. The build fails if a slug is invalid or two records would use the same slug. Before changing
-an identity field, such as adding a DOI to an existing publication, pin its current slug to keep its URL.
+The monthly sync runs `_cite/assign_slugs.py` to pin URLs for new papers. Editing a title or venue
+keeps the pinned URL stable. Changing the pinned slug changes the page URL. For entries without a
+slug, Jekyll falls back to a normalized DOI or title and year followed by a fingerprint. Slugs use
+only lowercase ASCII letters, digits, and hyphens. Duplicate or invalid slugs fail the build.
 
 ### Automatic publication sync
 

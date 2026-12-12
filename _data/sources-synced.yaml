@@ -1,9 +1,11 @@
 # Publications added automatically by _cite/sync_publications.py (reviewed through pull requests).
 # Edit entries freely: add code, dataset or model buttons as in sources.yaml.
+# Optional slug field: pins the publication page URL.
 # Optional abstract fields: abstract (plain text) and abstract_source (where it came from).
 
 - type: conference
   title: 'WALET: SHAP-Guided Classification of Wafer-Level E-Test Variability for Early Manufacturing Risk Detection'
+  slug: vts26-walet
   authors:
   - C.-Y. Chang
   - M. Nigh
@@ -25,6 +27,7 @@
   abstract_source: "OpenAlex"
 - type: conference
   title: Covert Information Leakage Via Hardware-Induced Spectral Shaping
+  slug: host26-covert-information-leakage
   authors:
   - A. Kontarinis
   - S. R. Dhole
@@ -47,6 +50,7 @@
   abstract_source: "OpenAlex"
 - type: journal
   title: Pulse-Shaping Hardware Trojan in Wireless Communication
+  slug: twc26-pulse-shaping-hardware-trojan
   authors:
   - S. R. Dhole
   - M. Farahnak-Ghazani
@@ -67,6 +71,7 @@
   abstract_source: "OpenAlex"
 - type: conference
   title: 'STAMP: Semiconductor Tool-chain Attestation through Wafer-Level Machine Learning-based Process Monitoring'
+  slug: dac26-stamp
   authors:
   - S. S. Tellakula
   - C. CHANG
@@ -88,6 +93,7 @@
   abstract_source: "OpenAlex"
 - type: journal
   title: Battery safety and security for electric urban air mobility
+  slug: cellrepphyssci25-battery-safety-security
   authors:
   - J. Ke
   - D. Jain
@@ -113,6 +119,7 @@
   abstract_source: "OpenAlex"
 - type: journal
   title: 'Biosecurity Primitive: Polymerase X‐based Genetic Physical Unclonable Functions'
+  slug: advsci25-biosecurity-primitive
   authors:
   - Z. Zhou
   - T. Kang
@@ -138,6 +145,7 @@
   abstract_source: "Crossref"
 - type: conference
   title: An SMT-Based Method for Identifying State-Holding Elements in Extracted Netlists
+  slug: itc25-smt-state-holding-elements
   authors:
   - A. Fowler
   - C. Sechen
@@ -158,6 +166,7 @@
   abstract_source: "OpenAlex"
 - type: conference
   title: 'Teaching Llamas to Test: A Language-Based Approach'
+  slug: itc25-teaching-llamas-test
   authors:
   - C. Vasileiou
   - Y. Makris
@@ -177,6 +186,7 @@
   abstract_source: "OpenAlex"
 - type: conference
   title: 'Unveiling the Mask: Trusted Semiconductor Manufacturing through Wafer-Level Mask-Set Attestation'
+  slug: iccad25-unveiling-mask
   authors:
   - S. S. Tellakula
   - C.-Y. Chang
@@ -200,6 +210,7 @@
   abstract_source: "OpenAlex"
 - type: conference
   title: Experimental Characterization and Empirical Beam Steering Analysis of a 28 GHz 1-Bit 8x8 RIS Reflectarray via Conductivity Pattern Modulation
+  slug: wpmc25-beam-steering-ris-reflectarray
   authors:
   - V. Papapostolou
   - A. Hatzopoulos
@@ -220,6 +231,7 @@
   abstract_source: "OpenAlex"
 - type: conference
   title: 'The Pulse-Shaping Trojan: Refinements and New Results'
+  slug: allerton25-pulse-shaping-trojan-refinements
   authors:
   - S. Dhole
   - M. Farahnak-Ghazani

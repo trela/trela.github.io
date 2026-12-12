@@ -63,6 +63,9 @@ jobs:
         continue-on-error: true
         run: python _cite/fetch_abstracts.py
 
+      - name: Assign publication slugs
+        run: python _cite/assign_slugs.py
+
       # the site renders _data/citations.yaml, so rebuild it in the same pull request
       - name: Rebuild citations
         run: python _cite/cite.py

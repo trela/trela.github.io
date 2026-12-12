@@ -1,0 +1,410 @@
+# Venue short names used at the start of publication page URLs (/publications/<venue><yy>-<words>/).
+# Matched against the entry's publisher text. Patents use patent-us<number> (or patent-pct-us<number>).
+# uncertain: true marks a short name chosen without a standard abbreviation.
+- venue: "IEEE Access"
+  short: access
+  papers: 1
+- venue: "Advanced Science"
+  short: advsci
+  uncertain: true
+  papers: 1
+- venue: "61st Allerton Conference on Communication, Control, and Computing"
+  short: allerton
+  papers: 1
+- venue: "Bulletin of the American Physical Society"
+  short: aps
+  uncertain: true
+  papers: 1
+- venue: "arXiv:2308:11042"
+  short: arxiv
+  papers: 1
+- venue: "Proceedings of the EEE Asian Hardware–Oriented Security and Trust Symposium (Asian-HOST)"
+  short: asianhost
+  papers: 1
+- venue: "Proceedings of the IEEE Asian South Pacific Design Automation Conference (ASP-DAC)"
+  short: aspdac
+  papers: 1
+- venue: "Proceedings of the IEEE Asian-Pacific Design Automation Conference (ASP-DAC)"
+  short: aspdac
+  papers: 1
+- venue: "Proceedings of the IEEE International Symposium on Asynchronous Circuits and Systems (ASYNC)"
+  short: async
+  papers: 3
+- venue: "Proceedings of the IEEE Asian Test Symposium (ATS)"
+  short: ats
+  papers: 3
+- venue: "bioRxiv"
+  short: biorxiv
+  papers: 1
+- venue: "Cell Reports Physical Science"
+  short: cellrepphyssci
+  uncertain: true
+  papers: 1
+- venue: "Proceedings of the IEEE Custom Integrated Circuits Conference (CICC)"
+  short: cicc
+  papers: 2
+- venue: "In T. Noulis, M. Soma (Editors), Mixed-Signal Circuits, CRC Press"
+  short: crc-mixed-signal-circuits
+  uncertain: true
+  papers: 1
+- venue: "IEEE Design Automation Conference (DAC)"
+  short: dac
+  papers: 1
+- venue: "Proceedings of the ACM Design Automation Conference (DAC)"
+  short: dac
+  papers: 1
+- venue: "Proceedings of the ACM/IEEE Design Automation Conference"
+  short: dac
+  papers: 2
+- venue: "Proceedings of the ACM/IEEE Design Automation Conference (DAC)"
+  short: dac
+  papers: 1
+- venue: "Proceedings of the Design Automation Conference (DAC)"
+  short: dac
+  papers: 1
+- venue: "Proceedings of the IEEE Design Automation and Test in Europe (DATE)"
+  short: date
+  papers: 6
+- venue: "Proceedings of the IEEE Design Automation and Test in Europe Conference (DATE)"
+  short: date
+  papers: 16
+- venue: "Proceedings of the IEEE Design, Automation & Test in Europe Conference (DATE)"
+  short: date
+  papers: 1
+- venue: "Proceedings of the IEEE Dallas Circuit and System Conference (DCAS)"
+  short: dcas
+  papers: 4
+- venue: "Proceedings of the IEEE Defect and Fault Tolerance Symposium (DFTS)"
+  short: dfts
+  papers: 1
+- venue: "Proceedings of the IEEE International Symposium on Defect and Fault Tolerance in VLSI Systems (DFTS)"
+  short: dfts
+  papers: 5
+- venue: "IEEE Design & Test of Computers"
+  short: dt
+  papers: 1
+- venue: "IEEE Design & Test of Computers (D&T)"
+  short: dt
+  papers: 4
+- venue: "IEEE Design and Test of Computers (D&T)"
+  short: dt
+  papers: 1
+- venue: "Special Issue on Speeding up Analog Integration and Test for Mixed-signal SOCs of the IEEE Design & Test of Computers (D&T)"
+  short: dt
+  papers: 1
+- venue: "Special Issue on Yield Learning of the IEEE Design and Test of Computers (D&T)"
+  short: dt
+  papers: 1
+- venue: "Special issue of IEEE Design & Test of Computers (D&T) on Verifying Physical Trustworthiness of Integrated Circuits and Systems"
+  short: dt
+  papers: 1
+- venue: "Proceedings of the IEEE European Test Symposium (ETS)"
+  short: ets
+  papers: 5
+- venue: "Formal Proceedings of the IEEE European Test Workshop (ETW)"
+  short: etw
+  papers: 1
+- venue: "Presented at the IEEE European Test Workshop"
+  short: etw
+  papers: 3
+- venue: "Presented at the IEEE European Test Workshop, Maastricht"
+  short: etw
+  papers: 1
+- venue: "Proceedings of the International Symposium on Field-Programmable Custom Computing Machines (FCCM 2025)"
+  short: fccm
+  papers: 1
+- venue: "Proceedings of the ACM Great Lakes Symposium on VLSI (GLSVLSI)"
+  short: glsvlsi
+  papers: 4
+- venue: "IEEE International Symposium on Hardware Oriented Security and Trust"
+  short: host
+  papers: 1
+- venue: "Proceedings of the IEEE International Symposium on Hardware Oriented Security and Trust (HOST)"
+  short: host
+  papers: 2
+- venue: "Proceedings of the IEEE International Workshop on Hardware Oriented Security and Trust (HOST)"
+  short: host
+  papers: 2
+- venue: "Proceedings of the IEEE Symposium on Hardware-Oriented Security and Trust (HOST)"
+  short: host
+  papers: 2
+- venue: "Proceedings of the IEEE Symposium on Hardware-Oriented Security and Trust (HOST), pp. 167-172"
+  short: host
+  papers: 1
+- venue: "IEEE/ACM International Conference On Computer Aided Design (ICCAD)"
+  short: iccad
+  papers: 1
+- venue: "Proceedings of the ACM/IEEE Design Automation Conference (ICCAD)"
+  short: iccad
+  uncertain: true
+  papers: 1
+- venue: "Proceedings of the ACM/IEEE International Conference on Computer-Aided Design (ICCAD)"
+  short: iccad
+  papers: 1
+- venue: "Proceedings of the IEEE International Conference on Computer-Aided Design (ICCAD)"
+  short: iccad
+  papers: 6
+- venue: "Proceedings of the IEEE/ACM International Conference on Computer-Aided Design (ICCAD)"
+  short: iccad
+  papers: 2
+- venue: "Proceedings of the IEEE International Conference on Computer Design (ICCD)"
+  short: iccd
+  papers: 9
+- venue: "Proceedings of the IEEE International Conference on Electronics Circuits and Systems (ICECS)"
+  short: icecs
+  papers: 2
+- venue: "Proceedings of the IEEE International Conference on Electronics, Circuits and Systems (ICECS)"
+  short: icecs
+  papers: 1
+- venue: "Proceedings of the International Conference on Field-Programmable Technology (ICFPT)"
+  short: icfpt
+  papers: 1
+- venue: "Proceedings of the IEEE International Conference on Image Processing (ICIP)"
+  short: icip
+  papers: 1
+- venue: "Proceedings of the IEEE/MTT-S International Microwave Symposium (IMS)"
+  short: ims
+  papers: 1
+- venue: "Proceedings of the IEEE International Mixed Signals, Sensors, and Systems Workshop (IMS3TW)"
+  short: ims3tw
+  uncertain: true
+  papers: 1
+- venue: "Integration: The VLSI Journal (JVLSI)"
+  short: integration
+  uncertain: true
+  papers: 2
+- venue: "Proceedings of the IEEE International On-Line Test Symposium (IOLTS)"
+  short: iolts
+  papers: 1
+- venue: "Proceedings of the IEEE International On-Line Testing Symposium (IOLTS)"
+  short: iolts
+  papers: 1
+- venue: "Proceedings of the IEEE On-Line Test Symposium (IOLTS)"
+  short: iolts
+  papers: 2
+- venue: "Proceedings of the IEEE On-Line Testing Symposium (IOLTS)"
+  short: iolts
+  papers: 2
+- venue: "Proceedings of the International On-Line Test Symposium (IOLTS)"
+  short: iolts
+  papers: 3
+- venue: "Proceedings of the IEEE International Symposium of Circuits and Systems (ISCAS)"
+  short: iscas
+  papers: 1
+- venue: "Proceedings of the IEEE International Symposium on Circuits and Systems (ISCAS)"
+  short: iscas
+  papers: 5
+- venue: "Proceedings of the IEEE International Symposium on Quality Electronic Design (ISQED)"
+  short: isqed
+  papers: 2
+- venue: "Proceedings of the ASM International Symposium for Test and Failure Analysis (ISTFA)"
+  short: istfa
+  papers: 1
+- venue: "Proceedings of the International Symposium on VLSI (ISVLSI)"
+  short: isvlsi
+  papers: 1
+- venue: "IEEE International Test Conference (ITC)"
+  short: itc
+  papers: 2
+- venue: "Proceedings of the IEEE International Test Conference (ITC)"
+  short: itc
+  papers: 24
+- venue: "Presented at the IEEE International Test Synthesis Workshop"
+  short: itsw
+  uncertain: true
+  papers: 1
+- venue: "IEEE Journal on Emerging and Selected Topics in Circuits and Systems (JETCAS)"
+  short: jetcas
+  papers: 2
+- venue: "Journal of Electronic Testing Theory and Applications (JETTA)"
+  short: jetta
+  papers: 1
+- venue: "Journal of Electronic Testing: Theory & Applications (JETTA)"
+  short: jetta
+  papers: 3
+- venue: "Journal of Electronic Testing: Theory & Applications (JETTA), Springer"
+  short: jetta
+  papers: 1
+- venue: "IEEE Journal of Solid-State Circuits (JSSC)"
+  short: jssc
+  papers: 1
+- venue: "Kuwait Journal of Science and Engineering (KJSE)"
+  short: kjse
+  papers: 1
+- venue: "Presented at the IEEE Latin American Test Workshop"
+  short: latw
+  papers: 1
+- venue: "Microelectronics Journal (MJ)"
+  short: mej
+  papers: 1
+- venue: "In L. T. Wang, C. E. Stroud, and N. A. Touba (Editors), System on-Chip Test Architectures, Morgan-Kaufman Publishers"
+  short: mk-soc-test-architectures
+  uncertain: true
+  papers: 1
+- venue: "Proceeding of the iEEE International Workshop on Microprocessor/SoC Test and Verification (MTV)"
+  short: mtv
+  papers: 1
+- venue: "Proceedings of the IEEE International Workshop on Microprocessor Test and Verification (MTV)"
+  short: mtv
+  papers: 1
+- venue: "Proceedings of IEEE Midwest Symposium on Circuits and Systems (MWSCAS)"
+  short: mwscas
+  papers: 1
+- venue: "Presented at the IEEE North Atlantic Test Workshop"
+  short: natw
+  papers: 2
+- venue: "Patent PCT/US2021/033108 · Filed May 18, 2021"
+  short: patent-pct-us2021033108
+  uncertain: true
+  papers: 1
+- venue: "Patent US 10,511,308 · Issued Dec. 17, 2019"
+  short: patent-us10511308
+  papers: 1
+- venue: "Patent US 10,855,285 (continuation) · Issued Dec. 1, 2020"
+  short: patent-us10855285
+  papers: 1
+- venue: "Patent US 11,362,362 (continuation) · Issued Jun. 28, 2022"
+  short: patent-us11362362
+  papers: 1
+- venue: "Patent US 11,449,658 · Issued Sep. 20, 2022"
+  short: patent-us11449658
+  papers: 1
+- venue: "Proceedings of the International Symposium on Power and Timing Modeling, Optimization and Simulation (PATMOS)"
+  short: patmos
+  papers: 1
+- venue: "Proceedings of the IEEE (P.IEEE)"
+  short: pieee
+  uncertain: true
+  papers: 1
+- venue: "Science Advances"
+  short: sciadv
+  papers: 1
+- venue: "SLAS Discovery"
+  short: slas
+  uncertain: true
+  papers: 1
+- venue: "Proceedings of the International Conference on Synthesis, Modeling, Analysis and Simulation Methods and Applications to Circuit Design (SMACD)"
+  short: smacd
+  papers: 1
+- venue: "In R. Vemuri and J. Emmert (Editors), Advanced in hardware Design for Security and Trust, CRC Press"
+  short: springer-crc-hw-design-security
+  uncertain: true
+  papers: 2
+- venue: "In S. Jajodia, R. Samarati and M. Yung (Editors), Encyclopedia of Cryptography, Security and Privacy, Springer"
+  short: springer-encyclopedia-crypto
+  uncertain: true
+  papers: 1
+- venue: "In S. Bhunia and M. Tehranipoor (Editors), The Hardware Trojan War: Attacks, Myths, and Defenses, Springer"
+  short: springer-hardware-trojan-war
+  uncertain: true
+  papers: 1
+- venue: "In M. Tehranipoor, C. Wang (Editors), Introduction to Hardware Security and Trust, Springer"
+  short: springer-hw-security-trust
+  uncertain: true
+  papers: 1
+- venue: "In A. Elfadel, D. Bonning and X. Li (Editors), Machine Learning in VLSI Computer-Aided Design, Springer"
+  short: springer-ml-vlsi-cad
+  uncertain: true
+  papers: 1
+- venue: "In C. H. Chang, M. Potkonjak (Editors), Secure System Design and Trustable Computing, Springer"
+  short: springer-secure-system-design
+  uncertain: true
+  papers: 1
+- venue: "IEEE Transactions on Computers (T. COMP)"
+  short: tc
+  uncertain: true
+  papers: 2
+- venue: "IEEE Transactions on Computers (T.COMP)"
+  short: tc
+  uncertain: true
+  papers: 1
+- venue: "IEEE Transactions on Computers (TCOMP)"
+  short: tc
+  uncertain: true
+  papers: 3
+- venue: "Special issue of IEEE Transactions on Computers (TCOMP) on Concurrent On-Line Testing and Error/Fault Resilience of Digital Systems"
+  short: tc
+  uncertain: true
+  papers: 2
+- venue: "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (T. CAD)"
+  short: tcad
+  papers: 9
+- venue: "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (T.CAD)"
+  short: tcad
+  papers: 1
+- venue: "IACR Transactions on Cryptographic Hardware and Embedded Systems (T.CHES)"
+  short: tches
+  papers: 1
+- venue: "IEEE Transactions on Device and Materials Reliability (T. DMR)"
+  short: tdmr
+  papers: 1
+- venue: "Proceedings of the SRC Technology and Talent for the 21st Century Conference (TECHCON)"
+  short: techcon
+  papers: 13
+- venue: "IEEE Transactions on Information Forensics and Security (T.IFS)"
+  short: tifs
+  papers: 4
+- venue: "Special Issue on Integrated Circuits and System Security of the IEEE Transactions on Information Forensics and Security (TIFS)"
+  short: tifs
+  papers: 1
+- venue: "IEEE Transactions on Instrumentation and Measurement (T. I &M)"
+  short: tim
+  papers: 1
+- venue: "Transactions on Machine Learning Research"
+  short: tmlr
+  papers: 1
+- venue: "IEEE Transactions on Microwave Theory and Techniques"
+  short: tmtt
+  papers: 1
+- venue: "IEEE Transactions on Neural Networks and Learning Systems (T.NNLS)"
+  short: tnnls
+  papers: 1
+- venue: "IEEE Transactions on Reliability (T. REL)"
+  short: tr
+  uncertain: true
+  papers: 2
+- venue: "Presented at the IEEE Test and Validation of High-Speed Analog Circuits"
+  short: tvhsac
+  uncertain: true
+  papers: 1
+- venue: "IEEE Transactions on Very Large Scale Integration (T.VLSI)"
+  short: tvlsi
+  papers: 3
+- venue: "IEEE Transactions on Very Large Scale of Integration Systems (T.VLSI)"
+  short: tvlsi
+  papers: 1
+- venue: "IEEE Transactions on Wireless Communications"
+  short: twc
+  papers: 1
+- venue: "in USENIX Security"
+  short: usenix
+  papers: 1
+- venue: "Proceedings of the IEEE Symposium on VLSI Circuits (VLSI-Circuits)"
+  short: vlsic
+  uncertain: true
+  papers: 1
+- venue: "Proceedings of the IEEE International Conference on VLSI Design (VLSI)"
+  short: vlsid
+  uncertain: true
+  papers: 1
+- venue: "(empty venue)"
+  short: vts
+  uncertain: true
+  papers: 1
+- venue: "IEEE 44th VLSI Test Symposium (VTS)"
+  short: vts
+  papers: 1
+- venue: "Proceedings of the IEEE VLSI Test Symposium (VTS)"
+  short: vts
+  papers: 27
+- venue: "In K. Iniewski (Editor), Advanced Circuits for Emerging Technologies, John Wiley & Sons"
+  short: wiley-advanced-circuits
+  uncertain: true
+  papers: 1
+- venue: "International Symposium on Wireless Personal Multimedia Communications (WPMC)"
+  short: wpmc
+  papers: 1
+- venue: "Presented at the IEEE International Workshop of RTL Test Generation"
+  short: wrtlt
+  uncertain: true
+  papers: 1

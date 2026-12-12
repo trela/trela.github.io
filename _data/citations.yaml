@@ -3,6 +3,7 @@
 - type: conference
   title: 'WALET: SHAP-Guided Classification of Wafer-Level E-Test Variability for
     Early Manufacturing Risk Detection'
+  slug: vts26-walet
   authors:
   - C.-Y. Chang
   - M. Nigh
@@ -42,6 +43,7 @@
   file: sources-synced.yaml
 - type: conference
   title: Covert Information Leakage Via Hardware-Induced Spectral Shaping
+  slug: host26-covert-information-leakage
   authors:
   - A. Kontarinis
   - S. R. Dhole
@@ -81,6 +83,7 @@
   file: sources-synced.yaml
 - type: journal
   title: Pulse-Shaping Hardware Trojan in Wireless Communication
+  slug: twc26-pulse-shaping-hardware-trojan
   authors:
   - S. R. Dhole
   - M. Farahnak-Ghazani
@@ -116,6 +119,7 @@
 - type: conference
   title: 'STAMP: Semiconductor Tool-chain Attestation through Wafer-Level Machine
     Learning-based Process Monitoring'
+  slug: dac26-stamp
   authors:
   - S. S. Tellakula
   - C. CHANG
@@ -148,6 +152,7 @@
   file: sources-synced.yaml
 - type: journal
   title: Battery safety and security for electric urban air mobility
+  slug: cellrepphyssci25-battery-safety-security
   authors:
   - J. Ke
   - D. Jain
@@ -190,6 +195,7 @@
 - type: journal
   title: "Biosecurity Primitive: Polymerase X\u2010based Genetic Physical Unclonable\
     \ Functions"
+  slug: advsci25-biosecurity-primitive
   authors:
   - Z. Zhou
   - T. Kang
@@ -234,6 +240,7 @@
   file: sources-synced.yaml
 - type: conference
   title: An SMT-Based Method for Identifying State-Holding Elements in Extracted Netlists
+  slug: itc25-smt-state-holding-elements
   authors:
   - A. Fowler
   - C. Sechen
@@ -263,6 +270,7 @@
   file: sources-synced.yaml
 - type: conference
   title: 'Teaching Llamas to Test: A Language-Based Approach'
+  slug: itc25-teaching-llamas-test
   authors:
   - C. Vasileiou
   - Y. Makris
@@ -301,6 +309,7 @@
 - type: conference
   title: 'Unveiling the Mask: Trusted Semiconductor Manufacturing through Wafer-Level
     Mask-Set Attestation'
+  slug: iccad25-unveiling-mask
   authors:
   - S. S. Tellakula
   - C.-Y. Chang
@@ -336,6 +345,7 @@
 - type: conference
   title: Experimental Characterization and Empirical Beam Steering Analysis of a 28
     GHz 1-Bit 8x8 RIS Reflectarray via Conductivity Pattern Modulation
+  slug: wpmc25-beam-steering-ris-reflectarray
   authors:
   - V. Papapostolou
   - A. Hatzopoulos
@@ -373,6 +383,7 @@
   file: sources-synced.yaml
 - type: conference
   title: 'The Pulse-Shaping Trojan: Refinements and New Results'
+  slug: allerton25-pulse-shaping-trojan-refinements
   authors:
   - S. Dhole
   - M. Farahnak-Ghazani
@@ -404,6 +415,7 @@
 - type: journal
   title: 'A TRAP for SAT: On the Imperviousness of a Transistor-Level Programmable
     Fabric to Satisfiability-Based Attacks'
+  slug: tches25-trap-sat
   authors:
   - A. Fowler
   - M. Shayan
@@ -444,6 +456,7 @@
 - type: journal
   title: Modeling Bidirectional Switches for Enabling Logic Equivalence Checking in
     a Transistor-Level Programmable Fabric
+  slug: tcad25-modeling-bidirectional-switches
   authors:
   - A. Jain
   - T. Broadfoot
@@ -481,6 +494,7 @@
   file: sources.yaml
 - type: journal
   title: Physically Secure Logic Locking With Nanomagnet Logic
+  slug: tcad25-physically-secure-logic-locking
   authors:
   - A. Edwards
   - N. Hassan
@@ -534,6 +548,7 @@
   file: sources.yaml
 - type: conference
   title: Can Llamas Learn the Language of Test?
+  slug: techcon25-llamas-language-test
   authors:
   - C. Vasileiou
   - Y. Makris
@@ -546,6 +561,7 @@
   file: sources.yaml
 - type: conference
   title: 'FREEDOM: FPGA-based Hardware Redaction Emulator'
+  slug: fccm25-freedom
   authors:
   - C. Sathe
   - Y. Makris
@@ -590,6 +606,7 @@
   file: sources.yaml
 - type: conference
   title: Efficient and Secure Cloud-based Split Logic Synthesis
+  slug: dcas25-cloud-split-logic-synthesis
   authors:
   - C. Sathe
   - Y. Makris
@@ -624,6 +641,7 @@
 - type: conference
   title: Enhancing Metrology to E-test Correlation Model Accuracy through Process
     Expertise Integration
+  slug: vts25-enhancing-metrology-etest-correlation
   authors:
   - C-Y. Chang
   - M. Nigh
@@ -662,6 +680,7 @@
   file: sources.yaml
 - type: conference
   title: FPGA-based Hardware Redaction Bitstream Fuzzing Attack
+  slug: aspdac25-fpga-redaction-bitstream-fuzzing
   authors:
   - C. Sathe
   - D. Chandrasekara
@@ -701,6 +720,7 @@
 - type: book-chapter
   title: Design Obfuscation and Performance Locking Solutions for Mixed-Signal, Analog
     and RF ICs
+  slug: springer-crc-hw-design-security25-design-obfuscation-performance-locking
   authors:
   - P. Mishra
   - A. Marshall
@@ -741,6 +761,7 @@
   file: sources.yaml
 - type: book-chapter
   title: Security Verification for Next-generation SoCs
+  slug: springer-crc-hw-design-security25-security-verification-socs
   authors:
   - S. Niftah
   - A. Srivastava
@@ -776,6 +797,7 @@
 - type: journal
   title: The History, Landscape, and Outlook of Human Cell Line Authentication and
     Security
+  slug: slas24-cell-line-authentication-security
   authors:
   - E. Harbut
   - Y. Makris
@@ -806,6 +828,7 @@
 - type: journal
   title: 'Bit-by-Bit: Investigating the Vulnerabilities of Binary Neural Networks
     to Adversarial Bit Flipping'
+  slug: tmlr24-bit-by-bit
   authors:
   - S. Kundu
   - S. Das
@@ -846,7 +869,9 @@
   plugin: sources.py
   file: sources.yaml
 - type: conference
-  title: Generation and Evaluation of Synthetic Process Control Monitoring Data
+  title: Generation and Quality Evaluation of Synthetic Process Control Monitoring
+    Data
+  slug: itc24-generation-evaluation-synthetic
   authors:
   - M. Nigh
   - J. Carulli
@@ -884,6 +909,7 @@
 - type: conference
   title: 'NSPG: Natural language Processing-based Security Property Generator for
     Hardware Security Assurance'
+  slug: dac24-nspg
   authors:
   - X. Meng
   - A. Srivastava
@@ -926,6 +952,7 @@
 - type: conference
   title: 19-GHz VCO with Phase Noise of-117 dBc/Hz at 1-MHz Offset Using an Array
     of Near Minimum Size Transistors and Intelligent Post Fabrication Selection
+  slug: ims24-vco-phase-noise
   authors:
   - F. Jalalibidgoli
   - Y. Makris
@@ -956,6 +983,7 @@
   file: sources.yaml
 - type: conference
   title: 'Testing a Transistor-Level Programmable Fabric: Challenges and Solutions'
+  slug: vts24-testing-transistor-level-fabric
   authors:
   - A. Jain
   - T. Broadfoot
@@ -996,6 +1024,7 @@
 - type: conference
   title: On the Sensitivity of Analog Artificial Neural Network Models to Process
     Variation
+  slug: vts24-sensitivity-analog-neural-network
   authors:
   - N. Afroz
   - A. Sayem
@@ -1032,6 +1061,7 @@
 - type: journal
   title: 'Statistical Methods for Detecting Recycled Electronics: From ICs to PCBs
     and Beyond'
+  slug: dt23-detecting-recycled-electronics
   authors:
   - K. Huang
   - Y. Liu
@@ -1057,6 +1087,7 @@
   file: sources.yaml
 - type: conference
   title: 'Unlocking Hardware Security Assurance: The potential of LLMs'
+  slug: arxiv23-unlocking-hardware-security-assurance
   authors:
   - X. Meng
   - A. Srivastava
@@ -1099,6 +1130,7 @@
   file: sources.yaml
 - type: conference
   title: 'FuncTeller: How Well Does eFPGA Hide Functionality?'
+  slug: usenix23-functeller
   authors:
   - Z. Han
   - M. Shayan
@@ -1141,6 +1173,7 @@
 - type: conference
   title: Machine Learning-Based Adaptive Outlier Detection For Underkill Reduction
     In Analog/RF IC Testing
+  slug: vts23-adaptive-outlier-detection-underkill
   authors:
   - V. Niranjan
   - D. Neethirajan
@@ -1178,6 +1211,7 @@
 - type: conference
   title: 'MANTIS: Machine Learning-Based Approximate Modeling of Redacted Integrated
     Circuits'
+  slug: date23-mantis
   authors:
   - C. Sathe
   - Y. Makris
@@ -1221,6 +1255,7 @@
 - type: conference
   title: Quo Vadis Signal? Automated Directionality extraction for Post-Programming
     Verification of a Transistor-Level Programmable Fabric
+  slug: date23-quo-vadis-signal
   authors:
   - A. Jain
   - T. Broadfoot
@@ -1256,6 +1291,7 @@
   file: sources.yaml
 - type: journal
   title: Genetic Physical Unclonable Functions in Human Cells
+  slug: sciadv22-genetic-physical-unclonable-functions
   authors:
   - Y. Li
   - M. Bidmeshki
@@ -1294,6 +1330,7 @@
 - type: journal
   title: "Phase Noise Reduction in LC VCO\u2019s Using an Array of Cross-Coupled Nanoscale\
     \ MOSFETs and Intelligent Post-Fabrication Selection"
+  slug: tmtt22-phase-noise-reduction-lc-vco
   authors:
   - P. Yelleswarapu
   - A. Jha
@@ -1331,6 +1368,7 @@
 - type: journal
   title: Physically and Algorithmically Secure Logic Locking with Hybrid CMOS-Nanomagnet
     Logic
+  slug: aps22-secure-logic-locking-cmos-nanomagnet
   authors:
   - A. Edwards
   - N. Hassan
@@ -1367,6 +1405,7 @@
   file: sources.yaml
 - type: conference
   title: Efficient CNN-Based Super Resolution Algorithms for mmWave Mobile Radar Imaging
+  slug: icip22-cnn-super-resolution-radar
   authors:
   - C. Vasileiou
   - J. Smith
@@ -1410,6 +1449,7 @@
 - type: conference
   title: Reducing Underkill Using Unsupervised Machine Learning-Based Method in Analog/RF
     IC Testing
+  slug: techcon22-reducing-underkill-unsupervised
   authors:
   - V. Niranjan
   - D. Neethirajan
@@ -1450,6 +1490,7 @@
   file: sources.yaml
 - type: conference
   title: A Defect Tolerance Framework for Improving Yield
+  slug: dac22-defect-tolerance-framework
   authors:
   - S. Thiagarajan
   - S. Natarajan
@@ -1490,6 +1531,7 @@
 - type: conference
   title: Physically and Algorithmically Secure Logic Locking with Hybrid CMOS/Nanomagnet
     Logic Circuits
+  slug: date22-secure-logic-locking-cmos-nanomagnet
   authors:
   - A. J. Edwards
   - N. Hassan
@@ -1528,6 +1570,7 @@
   file: sources.yaml
 - type: conference
   title: Machine Learning-Based Overkill Reduction through Inter-Test Correlation
+  slug: vts22-overkill-reduction-inter-test-correlation
   authors:
   - D. Neethirajan
   - V. Niranjan
@@ -1569,6 +1612,7 @@
   file: sources.yaml
 - type: conference
   title: 'MTBoM: Metal Trace to Bill of Materials Generation for PCB Reverse Engineering'
+  slug: dcas22-mtbom
   authors:
   - L. Nahar
   - J. Rajendran
@@ -1599,6 +1643,7 @@
   file: sources.yaml
 - type: conference
   title: Toward Accurate Timing Analysis for Transistor-Level Programmable Fabrics
+  slug: dcas22-timing-analysis-programmable-fabrics
   authors:
   - Q. Huang
   - J. Tian
@@ -1649,6 +1694,7 @@
 - type: conference
   title: Investigating the Effect of different eFPGAs fabrics on Logic Locking through
     HW Redaction
+  slug: dcas22-efpga-fabrics-logic-locking
   authors:
   - C. Sathe
   - Y. Makris
@@ -1688,6 +1734,7 @@
   file: sources.yaml
 - type: book-chapter
   title: 'Hardware-Induced Covert Channels in Wireless Networks: Risks and Remedies'
+  slug: springer-encyclopedia-crypto22-hardware-induced-covert-channels
   authors:
   - K. Subramani
   - A. Antonopoulos
@@ -1707,6 +1754,7 @@
   file: sources.yaml
 - type: patent
   title: Field Programmable Transistor Arrays
+  slug: patent-us11362362-field-programmable-transistor-arrays
   publisher: "Patent US 11,362,362 (continuation) \xB7 Issued Jun. 28, 2022"
   date: '2022-01-01'
   tags:
@@ -1724,6 +1772,7 @@
 - type: patent
   title: Methods for Generating Integrated Circuit (IC) Layout Synthetic Patterns
     and Related Computer Program Products
+  slug: patent-us11449658-ic-layout-synthetic-patterns
   publisher: "Patent US 11,449,658 \xB7 Issued Sep. 20, 2022"
   date: '2022-01-01'
   tags:
@@ -1753,6 +1802,7 @@
   file: sources.yaml
 - type: journal
   title: Provenance Attestation of Human Cells Using Physical Unclonable Functions
+  slug: biorxiv21-provenance-attestation-human-cells
   authors:
   - Y. Li
   - M. Bidmeshki
@@ -1792,6 +1842,7 @@
   file: sources.yaml
 - type: journal
   title: 'TPE: A Hardware-Based TLB Profiling Expert for Workload Reconstruction'
+  slug: jetcas21-tpe
   authors:
   - L. Zhou
   - Y. Zhang
@@ -1828,6 +1879,7 @@
 - type: journal
   title: Proof-Carrying Hardware-Based Information Flow Tracking in Analog/Mixed-Signal
     Designs
+  slug: jetcas21-proof-carrying-information-flow-tracking
   authors:
   - M. Bidmeshki
   - An. Antonopoulos
@@ -1873,6 +1925,7 @@
   file: sources.yaml
 - type: journal
   title: On Improving Hotspot Detection Through Synthetic Pattern-Based Database Enhancement
+  slug: tcad21-improving-hotspot-detection
   authors:
   - G. R. Reddy
   - C. Xanthopoulos
@@ -1907,6 +1960,7 @@
 - type: journal
   title: Improved Static Hand Gesture Classification on Deep Convolutional Neural
     Networks Using Novel Sterile Training Technique
+  slug: access21-hand-gesture-classification
   authors:
   - J. W. Smith
   - S. Thiagarajan
@@ -1953,6 +2007,7 @@
 - type: journal
   title: 'Bias Busters: Robustifying DL-based Lithographic Hotspot Detectors Against
     Backdooring Attacks'
+  slug: tcad21-bias-busters
   authors:
   - K. Liu
   - B. Tan
@@ -1991,6 +2046,7 @@
 - type: conference
   title: Machine-Learning Based Overkill Reduction using Correlation within the Probe
     Tests
+  slug: techcon21-overkill-reduction-probe-tests
   authors:
   - V. Niranjan
   - D. Neethirajan
@@ -2034,6 +2090,7 @@
   file: sources.yaml
 - type: conference
   title: Secure Logic Locking with Strain-Protected Nanomagnet Logic
+  slug: dac21-secure-logic-locking-nanomagnet
   authors:
   - N. Hassan
   - A. J. Edwards
@@ -2073,6 +2130,7 @@
   file: sources.yaml
 - type: conference
   title: 'Functional Locking through Omission: From HLS to Obfuscated Design'
+  slug: iccd21-functional-locking-omission
   authors:
   - Z. Wang
   - M. Shayan
@@ -2119,6 +2177,7 @@
   file: sources.yaml
 - type: conference
   title: Trim Time Reduction in Analog/RF ICs Based on Inter-Trim Correlation
+  slug: vts21-trim-time-reduction
   authors:
   - V. Niranjan
   - D. Neethirajan
@@ -2161,6 +2220,7 @@
   file: sources.yaml
 - type: patent
   title: Genetic Physical Unclonable Functions and Methods of Use Thereof
+  slug: patent-pct-us2021033108-genetic-physical-unclonable-functions
   publisher: "Patent PCT/US2021/033108 \xB7 Filed May 18, 2021"
   date: '2021-01-01'
   tags:
@@ -2172,6 +2232,7 @@
   file: sources.yaml
 - type: journal
   title: 'Hunting Security Bugs in SoC Designs: Lessons Learned'
+  slug: dt20-hunting-security-bugs
   authors:
   - M. Bidmeshki
   - Y
@@ -2199,6 +2260,7 @@
 - type: journal
   title: 'Amplitude-Modulating Analog/RF Hardware Trojans in Wireless Networks: Risks
     and Remedies'
+  slug: tifs20-amplitude-modulating-hardware-trojans
   authors:
   - K. S. Subramani
   - N. Helal
@@ -2243,6 +2305,7 @@
   file: sources.yaml
 - type: journal
   title: Automated Die Inking
+  slug: tdmr20-automated-die-inking
   authors:
   - C. Xanthopoulos
   - A. Neckerman
@@ -2276,6 +2339,7 @@
 - type: journal
   title: A Hardware-Based Architecture-Neutral Framework for Real-Time IoT Workload
     Forensics
+  slug: tc20-architecture-neutral-workload-forensics
   authors:
   - L. Zhou
   - Y
@@ -2312,6 +2376,7 @@
   file: sources.yaml
 - type: journal
   title: Hardware-based Real-time Workload Forensics
+  slug: dt20-hardware-based-workload-forensics
   authors:
   - Y. Zhang
   - L. Zhou
@@ -2336,6 +2401,7 @@
   file: sources.yaml
 - type: conference
   title: 'Hardware-Based Detection of Spectre Attacks: A Machine Learning Approach'
+  slug: asianhost20-detection-spectre-attacks
   authors:
   - Y. Zhang
   - Y. Makris
@@ -2369,6 +2435,7 @@
   file: sources.yaml
 - type: conference
   title: Defect Tolerance Estimation and Netlist Optimization for Digital Designs
+  slug: techcon20-defect-tolerance-estimation
   authors:
   - S. Thiagarajan
   - S. Natarajan
@@ -2404,6 +2471,7 @@
   file: sources.yaml
 - type: conference
   title: 'CASPER: CAD Framework for a Novel Transistor-Level Programmable Fabric'
+  slug: iscas20-casper
   authors:
   - M. Shihab
   - B. Ramanidharan
@@ -2443,6 +2511,7 @@
 - type: conference
   title: 'DECOY: DEflection-Driven HLS-Based Computation Partitioning for Obfuscating
     Intellectual PropertY'
+  slug: dac20-decoy
   authors:
   - J. Chen
   - M. Zaman
@@ -2483,6 +2552,7 @@
 - type: conference
   title: 'ATTEST: Application-Agnostic Testing of a Novel Transistor-Level Programmable
     Fabric'
+  slug: vts20-attest
   authors:
   - M. Shihab
   - B. Ramanidharan
@@ -2524,6 +2594,7 @@
 - type: conference
   title: 'Range Controlled Floating-Gate Transistors: A Unified Solution for Unlocking
     and Calibrating Analog ICs'
+  slug: date20-floating-gate-transistors
   authors:
   - S. G. R. Nimmalapudi
   - G. Volanis
@@ -2567,6 +2638,7 @@
 - type: conference
   title: An Efficient MILP-Based Aging-Aware Floorplanner for Multi-Context Coarse-Grained
     Runtime Reconfigurable FPGA
+  slug: date20-milp-aging-aware-floorplanner
   authors:
   - B. Hu
   - M. Shihab
@@ -2602,6 +2674,7 @@
   file: sources.yaml
 - type: patent
   title: Field Programmable Transistor Arrays
+  slug: patent-us10855285-field-programmable-transistor-arrays
   publisher: "Patent US 10,855,285 (continuation) \xB7 Issued Dec. 1, 2020"
   date: '2020-01-01'
   tags:
@@ -2621,6 +2694,7 @@
   file: sources.yaml
 - type: journal
   title: 'CAPE: A Cross-Layer Framework for Accurate Microprocessor Power Estimation'
+  slug: integration19-cape
   authors:
   - M. Zaman
   - M. Shihab
@@ -2663,6 +2737,7 @@
 - type: journal
   title: Demonstrating and Mitigating the Risk of a FEC-based Hardware Trojan in Wireless
     Networks
+  slug: tifs19-risk-fec-hardware-trojan
   authors:
   - K. Subramani
   - A. Antonopoulos
@@ -2705,6 +2780,7 @@
   file: sources.yaml
 - type: conference
   title: Design Space Exploration For Hotspot Detection
+  slug: mtv19-design-space-exploration-hotspot
   authors:
   - G. Rajavendra Reddy
   - Y. Makris
@@ -2737,6 +2813,7 @@
 - type: conference
   title: Extending the Lifetime of Coarse-Grained Runtime Reconfigurable FPGAs by
     Balancing Processing Element Usage
+  slug: icfpt19-extending-lifetime-fpgas
   authors:
   - B. Hu
   - M. Shihab
@@ -2770,6 +2847,7 @@
   file: sources.yaml
 - type: conference
   title: Revisiting Capacitor-Based Trojan Design and Detection
+  slug: iccd19-capacitor-based-trojan
   authors:
   - M. Bidmeshki
   - K. Subramani
@@ -2802,6 +2880,7 @@
 - type: conference
   title: 'VIPER: A Versatile and Intuitive Pattern GenERator for Early Design Space
     Exploration'
+  slug: itc19-viper
   authors:
   - G. Rajavendra Reddy
   - M. Bidmeshki
@@ -2843,6 +2922,7 @@
 - type: conference
   title: 'IPP: Subtle Anomaly Detection of Microscopic Probes using Deep Learning
     Based Image Completion'
+  slug: itc19-ipp
   authors:
   - K. Schaub
   - K. Ikeda
@@ -2873,6 +2953,7 @@
 - type: conference
   title: 'Machine Learning-Based Hotspot Detection: Fallacies, Pitfalls and Marching
     Orders'
+  slug: iccad19-hotspot-detection-fallacies
   authors:
   - G. Rajavendra Reddy
   - Y. Makris
@@ -2915,6 +2996,7 @@
   file: sources.yaml
 - type: conference
   title: Wafer-Level Adaptive Vmin Calibration Seed Forecasting using Inter-Vmin Correlation
+  slug: techcon19-vmin-calibration-seed-forecasting
   authors:
   - D. Neethirajan
   - C. Xanthopoulos
@@ -2952,6 +3034,7 @@
 - type: conference
   title: 'VIPER: A Versatile and Intuitive Pattern GenERator for Early Design Space
     Exploration'
+  slug: techcon19-viper
   authors:
   - G. Rajavendra Reddy
   - M. Bidmeshki
@@ -2994,6 +3077,7 @@
 - type: conference
   title: 'Post-Production Calibration of Analog/RF ICs: Recent Developments and A
     Fully Integrated Solution'
+  slug: smacd19-post-production-calibration
   authors:
   - A. Antonopoulos
   - G. Volanis
@@ -3026,6 +3110,7 @@
   file: sources.yaml
 - type: conference
   title: 'Trusted and Secure Design of Analog/RF ICs: Recent Developments'
+  slug: iolts19-trusted-secure-design
   authors:
   - K. Subramani
   - G. Volanis
@@ -3063,6 +3148,7 @@
   file: sources.yaml
 - type: conference
   title: Automated Die Inking through On-line Machine Learning
+  slug: iolts19-automated-die-inking
   authors:
   - C. Xanthopoulos
   - Y. Makris
@@ -3097,6 +3183,7 @@
 - type: conference
   title: Functional Obfuscation of Hardware Accelerators through Selective Partial
     Design Extraction onto an Embedded FPGA
+  slug: glsvlsi19-functional-obfuscation-accelerators
   authors:
   - B. Hu
   - J. Tian
@@ -3132,6 +3219,7 @@
   file: sources.yaml
 - type: conference
   title: Machine Learning-based Noise Classification and Decomposition in RF Transceivers
+  slug: vts19-noise-classification-decomposition
   authors:
   - D. Neethirajan
   - C. Xanthopoulos
@@ -3165,6 +3253,7 @@
   file: sources.yaml
 - type: conference
   title: Hardware-based Real-time Workload Forensics via Frame-level TLB Profiling
+  slug: vts19-workload-forensics-tlb-profiling
   authors:
   - Y. Zhang
   - L. Zhou
@@ -3203,6 +3292,7 @@
   file: sources.yaml
 - type: conference
   title: Analog Performance Locking through Neural Network-Based Biasing
+  slug: vts19-analog-performance-locking
   authors:
   - G. Volanis
   - Y. Lu
@@ -3240,6 +3330,7 @@
   file: sources.yaml
 - type: conference
   title: Wafer-Level Adaptive Vmin Calibration Seed Forecasting
+  slug: date19-vmin-calibration-seed-forecasting
   authors:
   - C. Xanthopoulos
   - D. Neethirajan
@@ -3272,6 +3363,7 @@
   file: sources.yaml
 - type: conference
   title: Design obfuscation with Selective Post-Fabrication Transistor-level Programming
+  slug: date19-design-obfuscation-transistor-level-programming
   authors:
   - M. Shihab
   - J. Tian
@@ -3315,6 +3407,7 @@
   file: sources.yaml
 - type: patent
   title: Field Programmable Transistor Arrays
+  slug: patent-us10511308-field-programmable-transistor-arrays
   publisher: "Patent US 10,511,308 \xB7 Issued Dec. 17, 2019"
   date: '2019-01-01'
   tags:
@@ -3335,6 +3428,7 @@
 - type: conference
   title: 'Hardware Dithering: A Run-Time Trojan Neutralization Method for Wireless
     Cryptographic ICs'
+  slug: itc18-hardware-dithering
   authors:
   - C. Kapatsori
   - Y. Liu
@@ -3370,6 +3464,7 @@
 - type: conference
   title: On the Use of Bayesian Networks for Resource-Efficient Self-Calibration of
     Analog/RF ICs
+  slug: itc18-bayesian-networks-self-calibration
   authors:
   - M. Andraud
   - L. Galindez
@@ -3412,6 +3507,7 @@
   file: sources.yaml
 - type: conference
   title: Pattern Matching Rule Ranking Through Design of Experiments and Silicon Validation
+  slug: istfa18-pattern-matching-rule-ranking
   authors:
   - G. Rajavendra Reddy
   - J. Wallner
@@ -3455,6 +3551,7 @@
 - type: conference
   title: Towards a Cross-Layer Framework for Accurate Power Modeling of Microprocessor
     Designs
+  slug: patmos18-cross-layer-power-modeling
   authors:
   - M. Zaman
   - M. Shihab
@@ -3494,6 +3591,7 @@
   file: sources.yaml
 - type: conference
   title: Wafer-Level Adaptive Vmin Seed Forecasting
+  slug: techcon18-vmin-seed-forecasting
   authors:
   - D. Neethirajan
   - C. Xanthopoulos
@@ -3526,6 +3624,7 @@
   file: sources.yaml
 - type: conference
   title: Hotspot Detection Through Clustering Based Root Cause Learning
+  slug: techcon18-hotspot-detection-clustering
   authors:
   - G. Rajavendra Reddy
   - Y. Makris
@@ -3545,6 +3644,7 @@
 - type: conference
   title: Enhanced Hotspot Detection Through Synthetic Pattern Generation and Design
     of Experiments
+  slug: vts18-enhanced-hotspot-detection
   authors:
   - G. Rajavendra Reddy
   - C. Xanthopoulos
@@ -3582,6 +3682,7 @@
 - type: conference
   title: Hardware-Assisted Rootkit Detection via On-line Statistical Fingerprinting
     of Process Execution
+  slug: date18-rootkit-detection
   authors:
   - L. Zhou
   - Y. Makris
@@ -3617,6 +3718,7 @@
   file: sources.yaml
 - type: conference
   title: Towards Provably-Secure Performance Locking
+  slug: date18-provably-secure-performance-locking
   authors:
   - M. Zaman
   - A. Sengupta
@@ -3654,6 +3756,7 @@
   file: sources.yaml
 - type: book-chapter
   title: Gaussian Process-Based Wafer-Level Correlation Modeling and its Applications
+  slug: springer-ml-vlsi-cad18-gaussian-process-wafer-level-correlation
   authors:
   - N. Kupp
   - K. Huang
@@ -3687,6 +3790,7 @@
   file: sources.yaml
 - type: journal
   title: 'Trusted Analog/Mixed-Signal/RF ICs: A Survey and a Perspective'
+  slug: dt17-trusted-analog-mixed-signal-rf
   authors:
   - A. Antonopoulos
   - C. Kapatsori
@@ -3716,6 +3820,7 @@
   file: sources.yaml
 - type: journal
   title: Yield Forecasting Across Semiconductor Fabrication Plants and Design Generations
+  slug: tcad17-yield-forecasting-fabrication-plants
   authors:
   - A. Ahmadi
   - H.-G. Stratigopoulos
@@ -3758,6 +3863,7 @@
 - type: journal
   title: 'Data Secrecy Protection through Information Flow Tracking in Proof-Carrying
     Hardware IP (Part I: Framework Fundamentals)'
+  slug: tifs17-data-secrecy-protection-part-i
   authors:
   - Y. Jin
   - X. Guo
@@ -3804,6 +3910,7 @@
 - type: journal
   title: 'Data Secrecy Protection through Information Flow Tracking in Proof-Carrying
     Hardware IP (Part II: Framework Automation)'
+  slug: tifs17-data-secrecy-protection-part-ii
   authors:
   - M. Bidmeshki
   - X. Guo
@@ -3845,6 +3952,7 @@
 - type: journal
   title: Silicon Demonstration of Hardware Trojan Design and Detection in Wireless
     Cryptographic ICs
+  slug: tvlsi17-silicon-demonstration-hardware-trojan
   authors:
   - Y. Liu
   - Y. Jin
@@ -3884,6 +3992,7 @@
 - type: conference
   title: 'ACE: Adaptive Channel Estimation for Detecting Analog/RF Trojans in WLAN
     Transceivers'
+  slug: iccad17-ace
   authors:
   - K. Subramani
   - A. Antonopoulos
@@ -3922,6 +4031,7 @@
   file: sources.yaml
 - type: conference
   title: 'Automated Die Inking: A Pattern Recognition-Based Approach'
+  slug: itc17-automated-die-inking
   authors:
   - C. Xanthopoulos
   - P. Sarson
@@ -3953,6 +4063,7 @@
 - type: conference
   title: Enhanced Hotspot Detection Through Synthetic Hotspot Generation and Design
     of Experiments
+  slug: techcon17-enhanced-hotspot-detection
   authors:
   - G. Rajavendra Reddy
   - C. Xanthopoulos
@@ -3992,6 +4103,7 @@
   file: sources.yaml
 - type: conference
   title: Wafer-Level Adaptive Trim Seed Forecasting
+  slug: iscas17-trim-seed-forecasting
   authors:
   - C. Xanthopoulos
   - A. Ahmadi
@@ -4031,6 +4143,7 @@
 - type: conference
   title: 'Security and Trust in the Analog/Mixed-Signal/RF Domain: A Survey and a
     Perspective'
+  slug: ets17-security-trust-analog
   authors:
   - A. Antonopoulos
   - C. Kapatsori
@@ -4065,6 +4178,7 @@
   file: sources.yaml
 - type: conference
   title: What to Lock? Functional and Parametric Locking
+  slug: glsvlsi17-what-to-lock
   authors:
   - M. Yasin
   - A. Sengupta
@@ -4103,6 +4217,7 @@
 - type: conference
   title: 'INFECT: INconspicuous FEC-based Trojan: A Hardware Attack on an 802.11a/g
     Wireless Network'
+  slug: host17-infect
   authors:
   - K. Subramani
   - A. Antonopoulos
@@ -4142,6 +4257,7 @@
 - type: conference
   title: 'Knob Non-Idealities in Learning-Based Post-Production Tuning of Analog/RF
     ICs: Impact & Remedies'
+  slug: vts17-knob-non-idealities
   authors:
   - Y. Lu
   - G. Volanis
@@ -4186,6 +4302,7 @@
   file: sources.yaml
 - type: conference
   title: Hardware-based On-line Intrusion Detection via System Call Routine Fingerprinting
+  slug: date17-intrusion-detection
   authors:
   - L. Zhou
   - Y. Makris
@@ -4216,6 +4333,7 @@
 - type: conference
   title: Information Flow Tracking in Analog/Mixed-Signal Designs through Proof-Carrying
     Hardware IP
+  slug: date17-information-flow-tracking
   authors:
   - M. Bidmeshki
   - A. Antonopoulos
@@ -4256,6 +4374,7 @@
 - type: conference
   title: A Field Programmable Transistor Array Featuring Single-Cycle Partial/Full
     Dynamic Reconfiguration
+  slug: date17-field-programmable-transistor-array
   authors:
   - J. Tian
   - G. Rajavendra Reddy
@@ -4297,6 +4416,7 @@
   file: sources.yaml
 - type: book-chapter
   title: Hardware Trojans in Analog, Mixed-Signal and RF ICs
+  slug: springer-hardware-trojan-war17-hardware-trojans-analog
   authors:
   - A. Antonopoulos
   - C. Kapatsori
@@ -4319,6 +4439,7 @@
   file: sources.yaml
 - type: journal
   title: Toward Silicon-Based Cognitive Neuromorphic ICs - A Survey
+  slug: dt16-silicon-cognitive-neuromorphic
   authors:
   - G. Volanis
   - A. Antonopoulos
@@ -4343,6 +4464,7 @@
   file: sources.yaml
 - type: conference
   title: Hardware-based Workload Forensics and Malware Detection in Microprocessors
+  slug: mtv16-workload-forensics-malware-detection
   authors:
   - L. Zhou
   - Y. Makris
@@ -4378,6 +4500,7 @@
   file: sources.yaml
 - type: conference
   title: A Machine Learning Approach to Fab-of-Origin Attestation
+  slug: iccad16-fab-of-origin-attestation
   authors:
   - A. Ahmadi
   - M. Bidmeshki
@@ -4411,6 +4534,7 @@
   file: sources.yaml
 - type: conference
   title: Harnessing Process Variations for Optimizing Wafer-Level Probe-Test Flow
+  slug: itc16-harnessing-process-variations
   authors:
   - A. Ahmadi
   - C. Xanthopoulos
@@ -4452,6 +4576,7 @@
 - type: conference
   title: Hardware-Based Attacks to Compromise the Cryptographic Security of an Election
     System
+  slug: iccd16-attacks-election-system
   authors:
   - M. Bidmeshki
   - G. Rajavendra Reddy
@@ -4487,6 +4612,7 @@
 - type: conference
   title: Harnessing Process Variation Signature for Dynamic Selection of Probe-Test
     Flow
+  slug: techcon16-process-variation-signature-probe-test
   authors:
   - A. Ahmadi
   - C. Xanthopoulos
@@ -4523,6 +4649,7 @@
 - type: conference
   title: -197dBc/Hz FOM 4.3-GHz VCO Using an Addressable Array of Minimum-Sized NMOS
     Cross-Coupled Transistor Pairs in 65-nm CMOS
+  slug: vlsic16-vco-minimum-sized-transistors
   authors:
   - A. Jha
   - A. Ahmadi
@@ -4556,6 +4683,7 @@
   file: sources.yaml
 - type: conference
   title: Harnessing Fabrication Process Signature for Predicting Yield Across Designs
+  slug: iscas16-fabrication-process-signature-yield
   authors:
   - A. Ahmadi
   - A. Nahar
@@ -4592,6 +4720,7 @@
   file: sources.yaml
 - type: conference
   title: 'Hardware-Based Workload Forensics: Process Reconstruction via TLB Monitoring'
+  slug: host16-workload-forensics-process-reconstruction
   authors:
   - L. Zhou
   - Y. Makris
@@ -4626,6 +4755,7 @@
 - type: conference
   title: Wafer-Level Process Variation-Driven Probe-Test Flow Selection for Test Cost
     Reduction in Analog/RF ICs
+  slug: vts16-probe-test-flow-selection
   authors:
   - A. Ahmadi
   - A. Nahar
@@ -4669,6 +4799,7 @@
   file: sources.yaml
 - type: conference
   title: On-Die Learning-Based Self-Calibration of Analog/RF ICs
+  slug: vts16-on-die-self-calibration
   authors:
   - G. Volanis
   - D. Maliuk
@@ -4707,6 +4838,7 @@
 - type: journal
   title: Multiple-Bit Upset Protection in Microprocessor Memory Arrays using Vulnerability-based
     Parity Optimization and Interleaving
+  slug: tvlsi15-multiple-bit-upset-protection
   authors:
   - M. Maniatakos
   - M. Michael
@@ -4745,6 +4877,7 @@
   file: sources.yaml
 - type: journal
   title: Revisiting Vulnerability Analysis in Modern Microprocessors
+  slug: tc15-revisiting-vulnerability-analysis
   authors:
   - M. Maniatakos
   - M. Michael
@@ -4786,6 +4919,7 @@
 - type: journal
   title: 'An Experimentation Platform for On-chip Integration of Analog Neural Networks:
     A Pathway to Trusted and Robust Analog/RF ICs'
+  slug: tnnls15-experimentation-platform-analog-neural-networks
   authors:
   - D. Maliuk
   - Y. Makris
@@ -4820,6 +4954,7 @@
   file: sources.yaml
 - type: journal
   title: Recycled IC Detection based on Statistical Methods
+  slug: tcad15-recycled-ic-detection
   authors:
   - K. Huang
   - N. Korolja
@@ -4851,6 +4986,7 @@
 - type: journal
   title: Low-Cost Analog/RF IC Testing through Combined Intra- and Inter-Die Correlation
     Models
+  slug: dt15-low-cost-analog-rf-testing
   authors:
   - K. Huang
   - N. Kupp
@@ -4879,6 +5015,7 @@
 - type: conference
   title: Yield Forecasting in Fab-to-Fab Production Migration Based on Bayesian Model
     Fusion
+  slug: iccad15-yield-forecasting-fab-to-fab
   authors:
   - A. Ahmadi
   - H. Stratigopoulos
@@ -4917,6 +5054,7 @@
 - type: conference
   title: A Comparative Study of One-Shot Statistical Calibration Methods for Analog
     / RF ICs
+  slug: itc15-one-shot-statistical-calibration
   authors:
   - Y. Lu
   - K. Subramani
@@ -4957,6 +5095,7 @@
   file: sources.yaml
 - type: conference
   title: Concurrent Hardware Trojan Detection in Wireless Cryptographic ICs
+  slug: itc15-concurrent-hardware-trojan-detection
   authors:
   - Y. Liu
   - G. Volanis
@@ -4994,6 +5133,7 @@
   file: sources.yaml
 - type: conference
   title: Reliability Enhancement of Multi-core Processors Using Machine-Learning Techniques
+  slug: techcon15-reliability-enhancement-multi-core
   authors:
   - M. Zaman
   - A. Ahmadi
@@ -5023,6 +5163,7 @@
   file: sources.yaml
 - type: conference
   title: Silicon Demonstration of Statistical Post-Production Tuning
+  slug: isvlsi15-statistical-post-production-tuning
   authors:
   - Y. Lu
   - K. Subramani
@@ -5057,6 +5198,7 @@
 - type: conference
   title: 'Workload Characterization and Prediction: A Pathway to Reliable Multi-core
     Systems'
+  slug: iolts15-workload-characterization-prediction
   authors:
   - M. Zaman
   - A. Ahmadi
@@ -5098,6 +5240,7 @@
 - type: conference
   title: Toward Automatic Proof Generation for Information Flow Policies in Third-Party
     Hardware IP
+  slug: host15-automatic-proof-generation
   authors:
   - M. Bidmeshki
   - Y. Makris
@@ -5140,6 +5283,7 @@
   file: sources.yaml
 - type: conference
   title: 'VeriCoq: a Verilog-to-Coq Converter for Proof-Carrying Hardware Automation'
+  slug: iscas15-vericoq
   authors:
   - M. Bidmeshki
   - Y. Makris
@@ -5172,6 +5316,7 @@
   file: sources.yaml
 - type: conference
   title: Yield Prognosis for Fab-to-Fab Product Migration
+  slug: vts15-yield-prognosis-fab-to-fab
   authors:
   - A. Ahmadi
   - K. Huang
@@ -5209,6 +5354,7 @@
   file: sources.yaml
 - type: book-chapter
   title: Hardware Trojan Detection in Analog/RF Integrated Circuits
+  slug: springer-secure-system-design15-hardware-trojan-detection-analog-rf
   authors:
   - Y. Jin
   - D. Maliuk
@@ -5242,6 +5388,7 @@
   file: sources.yaml
 - type: book-chapter
   title: Machine Learning-Based BIST in Analog/RF ICs
+  slug: crc-mixed-signal-circuits15-machine-learning-bist
   authors:
   - D. Maliuk
   - H. Stratigopoulos
@@ -5260,6 +5407,7 @@
 - type: journal
   title: 'Counterfeit Integrated Circuits: A Rising Threat in the Global Semiconductor
     Supply Chain'
+  slug: pieee14-counterfeit-integrated-circuits
   authors:
   - U. Guinn
   - K. Huang
@@ -5296,6 +5444,7 @@
 - type: conference
   title: 'Spatiotemporal Wafer-level Correlation Modeling with Progressive Sampling:
     A Pathway to HVM Yield Estimation'
+  slug: itc14-spatiotemporal-wafer-level-correlation
   authors:
   - A. Ahmadi
   - K. Huang
@@ -5327,6 +5476,7 @@
   file: sources.yaml
 - type: conference
   title: IC Laser Trimming Speed-Up through Wafer-level Spatial Correlation Modeling
+  slug: itc14-ic-laser-trimming
   authors:
   - C. Xanthopoulos
   - K. Huang
@@ -5362,6 +5512,7 @@
 - type: conference
   title: 'On-chip intelligence: A pathway to self-testable, tunable, and trusted analog/RF
     ICs'
+  slug: mwscas14-on-chip-intelligence
   authors:
   - D. Maliuk
   - Y. Makris
@@ -5395,6 +5546,7 @@
 - type: conference
   title: Hardware Trojan detection through golden chip-free statistical side-channel
     fingerprinting
+  slug: dac14-hardware-trojan-detection-fingerprinting
   authors:
   - Y. Liu
   - K. Huang
@@ -5429,6 +5581,7 @@
   file: sources.yaml
 - type: conference
   title: An Analog Non-Volatile Neural Network Platform for Prototyping RF BIST Solutions
+  slug: date14-analog-neural-network-platform
   authors:
   - D. Maliuk
   - Y. Makris
@@ -5462,6 +5615,7 @@
   file: sources.yaml
 - type: journal
   title: On the Impact of Performance Faults in Modern Microprocessors
+  slug: jetta13-performance-faults-microprocessors
   authors:
   - N. Karimi
   - M. Maniatakos
@@ -5494,6 +5648,7 @@
   file: sources.yaml
 - type: journal
   title: Low-cost Concurrent Error Detection for Floating Point Unit (FPU) Controllers
+  slug: tc13-concurrent-error-detection-fpu
   authors:
   - M. Maniatakos
   - P. Kudva
@@ -5533,6 +5688,7 @@
   file: sources.yaml
 - type: conference
   title: A Proof-Carrying Based Framework for Trusted Microprocessor IP
+  slug: iccad13-proof-carrying-trusted-microprocessor
   authors:
   - Y. Jin
   - Y. Makris
@@ -5566,6 +5722,7 @@
 - type: conference
   title: 'Hardware Trojans in Wireless Cryptographic ICs: Silicon Demonstration &
     Detection Method Evaluation'
+  slug: iccad13-hardware-trojans-wireless-cryptographic
   authors:
   - Y. Liu
   - Y. Jin
@@ -5600,6 +5757,7 @@
   file: sources.yaml
 - type: conference
   title: Process Monitoring through Wafer-level Spatial Variation Decomposition
+  slug: itc13-process-monitoring-spatial-variation
   authors:
   - K. Huang
   - N. Kupp
@@ -5640,6 +5798,7 @@
 - type: conference
   title: 'Counterfeit Electronics: A Rising Threat in the Semiconductor Manufacturing
     Industry'
+  slug: itc13-counterfeit-electronics
   authors:
   - K. Huang
   - J. Carulli
@@ -5673,6 +5832,7 @@
   file: sources.yaml
 - type: conference
   title: A Post-Deployment IC Trust Evaluation Architecture
+  slug: iolts13-post-deployment-trust-evaluation
   authors:
   - Y. Jin
   - D. Maliuk
@@ -5710,6 +5870,7 @@
 - type: conference
   title: Challenges and Benefits of Multiple Bit Upset (MBU) Vulnerability Analysis
     in Modern Microprocessors
+  slug: iolts13-multiple-bit-upset-vulnerability
   authors:
   - M. Maniatakos
   - M. Michael
@@ -5746,6 +5907,7 @@
 - type: conference
   title: Cycle Accurate Information Assurance by Proof Carrying-Based Signal Sensitivity
     Tracing
+  slug: host13-cycle-accurate-information-assurance
   authors:
   - Y. Jin
   - B. Yang
@@ -5782,6 +5944,7 @@
   file: sources.yaml
 - type: conference
   title: Reconciling the IC Test and Security Dichotomy
+  slug: ets13-ic-test-security-dichotomy
   authors:
   - O. Sinanoglu
   - N. Karimi
@@ -5817,6 +5980,7 @@
 - type: conference
   title: On Combining Alternate Test with Spatial Correlation Modeling in Analog/RF
     ICs
+  slug: ets13-alternate-test-spatial-correlation
   authors:
   - K. Huang
   - N. Kupp
@@ -5852,6 +6016,7 @@
 - type: conference
   title: Handling Discontinuous Effects in Modeling Spatial Correlation of Wafer-level
     Analog/RF Tests
+  slug: date13-discontinuous-effects-spatial-correlation
   authors:
   - K. Huang
   - N. Kupp
@@ -5891,6 +6056,7 @@
   file: sources.yaml
 - type: conference
   title: AVF-driven Parity Optimization for MBU Protection of In-core Memory Arrays
+  slug: date13-avf-parity-optimization
   authors:
   - M. Maniatakos
   - M. Michael
@@ -5929,6 +6095,7 @@
   file: sources.yaml
 - type: workshop
   title: Analog Implementation of Ontogenic Neural Networks for RF Built-In Self-Test
+  slug: tvhsac13-ontogenic-neural-networks
   authors:
   - D. Maliuk
   - Y. Makris
@@ -5957,6 +6124,7 @@
 - type: journal
   title: Global Signal Vulnerability (GSV) Analysis for Selective State Element Hardening
     on Modern Microprocessors
+  slug: tc12-global-signal-vulnerability
   authors:
   - M. Maniatakos
   - C. Tirumurti
@@ -5994,6 +6162,7 @@
   file: sources.yaml
 - type: journal
   title: Applying the Model-View-Controller Paradigm to Adaptive Test
+  slug: dt12-model-view-controller-adaptive-test
   authors:
   - N. Kupp
   - Y. Makris
@@ -6019,6 +6188,7 @@
 - type: journal
   title: 'Proof-Carrying Hardware Intellectual Property: A Pathway to Trusted Module
     Acquisition'
+  slug: tifs12-proof-carrying-hardware-intellectual
   authors:
   - E. Love
   - Y. Jin
@@ -6057,6 +6227,7 @@
 - type: conference
   title: 'Integrated Optimization of Semiconductor Manufacturing: A Machine Learning
     Approach'
+  slug: itc12-integrated-optimization-manufacturing
   authors:
   - N. Kupp
   - Y. Makris
@@ -6094,6 +6265,7 @@
 - type: conference
   title: Spatial Estimation of Wafer Measurement Parameters Using Gaussian Process
     Models
+  slug: itc12-spatial-estimation-wafer-measurement
   authors:
   - N. Kupp
   - K. Huang
@@ -6132,6 +6304,7 @@
 - type: conference
   title: Vulnerability-Based Interleaving for Multi-Bit Upset (MBU) Protection in
     Modern Microprocessors
+  slug: itc12-vulnerability-based-interleaving
   authors:
   - M. Maniatakos
   - M. Michael
@@ -6169,6 +6342,7 @@
   file: sources.yaml
 - type: conference
   title: Spatial Correlation Modeling For Probe Test Cost Reduction in RF Devices
+  slug: iccad12-spatial-correlation-modeling
   authors:
   - N. Kupp
   - K. Huang
@@ -6205,6 +6379,7 @@
   file: sources.yaml
 - type: conference
   title: Parametric Counterfeit IC Detection via Support Vector Machines
+  slug: dfts12-parametric-counterfeit-ic-detection
   authors:
   - K. Huang
   - J. Carulli
@@ -6235,6 +6410,7 @@
   file: sources.yaml
 - type: conference
   title: Exposing Vulnerabilities of Untrusted Computing Platforms
+  slug: iccd12-vulnerabilities-untrusted-platforms
   authors:
   - Y. Jin
   - M. Maniatakos
@@ -6266,6 +6442,7 @@
 - type: conference
   title: A Reconfigurable Dual-Mode Weight Storage Analog Neural Network Experimentation
     Platform
+  slug: iscas12-dual-mode-neural-network-platform
   authors:
   - D. Maliuk
   - Y. Makris
@@ -6303,6 +6480,7 @@
 - type: conference
   title: Proof Carrying-Based Information Flow Tracking for Data Secrecy Protection
     and Hardware Trust
+  slug: vts12-proof-carrying-information-flow-tracking
   authors:
   - Y. Jin
   - Y. Makris
@@ -6336,6 +6514,7 @@
 - type: conference
   title: 'Towards a Fully Stand-Alone Analog/RF BIST: A Cost-Effective Implementation
     of a Neural Classifier'
+  slug: vts12-stand-alone-analog-rf-bist
   authors:
   - D. Maliuk
   - N. Kupp
@@ -6372,6 +6551,7 @@
   file: sources.yaml
 - type: conference
   title: Post-Deployment Trust Evaluation in Wireless Cryptographic ICs
+  slug: date12-post-deployment-trust-evaluation
   authors:
   - Y. Jin
   - D. Maliuk
@@ -6409,6 +6589,7 @@
   file: sources.yaml
 - type: book-chapter
   title: Checkers for On-line Self-Testing of Analog Circuits
+  slug: wiley-advanced-circuits12-checkers-self-testing-analog
   authors:
   - H. Stratigopoulos
   - Y. Makris
@@ -6426,6 +6607,7 @@
   file: sources.yaml
 - type: journal
   title: Improving Analog and RF Device Yield through Performance Calibration
+  slug: dt11-improving-analog-rf-yield
   authors:
   - N. Kupp
   - H. Huang
@@ -6455,6 +6637,7 @@
 - type: journal
   title: A Workload-Cognizant Concurrent Error Detection Method for a Modern Microprocessor
     Controller
+  slug: tc11-workload-cognizant-error-detection
   authors:
   - N. Karimi
   - M. Maniatakos
@@ -6499,6 +6682,7 @@
 - type: journal
   title: Instruction-Level Impact Analysis of Low-Level Errors in a Modern Microprocessor
     Controller
+  slug: tc11-instruction-level-impact-analysis
   authors:
   - M. Maniatakos
   - N. Karimi
@@ -6539,6 +6723,7 @@
   file: sources.yaml
 - type: conference
   title: 'PSCML: Pseudo-Static Current Mode Logic'
+  slug: icecs11-pscml
   authors:
   - Y. Jin
   - Y. Makris
@@ -6567,6 +6752,7 @@
   file: sources.yaml
 - type: conference
   title: On Proving the Performance of Alternative RF Tests
+  slug: iccad11-proving-performance-alternative-rf-tests
   authors:
   - N. Kupp
   - H.-G. Stratigopoulos
@@ -6600,6 +6786,7 @@
   file: sources.yaml
 - type: conference
   title: Is Single-Scheme Trojan Prevention Sufficient?
+  slug: iccd11-single-scheme-trojan-prevention
   authors:
   - Y. Jin
   - Y. Makris
@@ -6632,6 +6819,7 @@
   file: sources.yaml
 - type: conference
   title: 'Feature Selection Methods For Analog and RF Test: A Case Study'
+  slug: techcon11-feature-selection-analog-rf-test
   authors:
   - N. Kupp
   - H. Stratigopoulos
@@ -6665,6 +6853,7 @@
   file: sources.yaml
 - type: conference
   title: Enhancing Security via Provably Trustworthy Hardware Intellectual Property
+  slug: host11-trustworthy-hardware-intellectual
   authors:
   - E. Love
   - Y. Jin
@@ -6701,6 +6890,7 @@
   file: sources.yaml
 - type: conference
   title: AVF Analysis Acceleration via Hierarchical SFI
+  slug: ets11-avf-analysis-acceleration
   authors:
   - M. Maniatakos
   - C. Tirumurti
@@ -6732,6 +6922,7 @@
   file: sources.yaml
 - type: conference
   title: 'PPM-Accuracy Error Estimates for Low-Cost Analog Test: A Case Study'
+  slug: ims3tw11-ppm-accuracy-error-estimates
   authors:
   - N. Kupp
   - H. Stratigopoulos
@@ -6773,6 +6964,7 @@
 - type: conference
   title: Exponent Monitoring for Low-Cost Concurrent Error Detection in FPU Control
     Logic
+  slug: vts11-exponent-monitoring
   authors:
   - M. Maniatakos
   - P. Kudva
@@ -6812,6 +7004,7 @@
   file: sources.yaml
 - type: conference
   title: Correlating Inline Data with Final Test Outcomes in Analog/RF Devices
+  slug: date11-correlating-inline-data
   authors:
   - N. Kupp
   - M. Slamani
@@ -6845,6 +7038,7 @@
   file: sources.yaml
 - type: book-chapter
   title: Design for Hardware Trust
+  slug: springer-hw-security-trust11-design-hardware-trust
   authors:
   - Y. Jin
   - E. Love
@@ -6877,6 +7071,7 @@
   file: sources.yaml
 - type: journal
   title: Hardware Trojans in Wireless Cryptographic Integrated Circuits
+  slug: dt10-hardware-trojans-wireless-cryptographic
   authors:
   - Y. Jin
   - Y. Makris
@@ -6911,6 +7106,7 @@
   file: sources.yaml
 - type: journal
   title: RF Specification Test Compaction using Learning Machines
+  slug: tvlsi10-rf-specification-test-compaction
   authors:
   - H-G. Stratigopoulos
   - P. Drineas
@@ -6942,6 +7138,7 @@
   file: sources.yaml
 - type: conference
   title: 'DFTT: Design for Trojan Test'
+  slug: icecs10-dftt
   authors:
   - Y. Jin
   - N. Kupp
@@ -6974,6 +7171,7 @@
   file: sources.yaml
 - type: conference
   title: Analog Neural Network Design for RF Built-In Self-Test
+  slug: itc10-analog-neural-network-design
   authors:
   - D. Maliuk
   - H. Stratigopoulos
@@ -7007,6 +7205,7 @@
   file: sources.yaml
 - type: conference
   title: Post-Production Performance Calibration in Analog/RF Devices
+  slug: itc10-post-production-performance-calibration
   authors:
   - N. Kupp
   - H. Huang
@@ -7039,6 +7238,7 @@
 - type: conference
   title: An Analog VLSI Implementation of a Multilayer Perceptron and its Application
     Towards Built-In Self-Test in Analog Circuits
+  slug: iolts10-analog-vlsi-multilayer-perceptron
   authors:
   - D. Maliuk
   - H. Stratigopoulos
@@ -7067,6 +7267,7 @@
   file: sources.yaml
 - type: conference
   title: Workload-Driven Selective Hardening of Control State Elements in Modern Microprocessors
+  slug: vts10-workload-driven-selective-hardening
   authors:
   - M. Maniatakos
   - Y. Makris
@@ -7102,6 +7303,7 @@
 - type: journal
   title: On Boosting the Accuracy of Non-RF to RF Correlation-Based Specification
     Test Compaction
+  slug: jetta09-boosting-accuracy-test-compaction
   authors:
   - N. Kupp
   - P. Drineas
@@ -7138,6 +7340,7 @@
 - type: journal
   title: Parity-Based Concurrent Error Detection with Bounded-Latency in Finite State
     Machines
+  slug: kjse09-parity-based-error-detection
   authors:
   - S. Almukhaizim
   - P. Drineas
@@ -7169,6 +7372,7 @@
   file: sources.yaml
 - type: journal
   title: Soft Error Tolerance and Mitigation in Asynchronous Burst Mode Circuits
+  slug: tvlsi09-soft-error-tolerance-asynchronous
   authors:
   - S. Almukhaizim
   - F. Shi
@@ -7210,6 +7414,7 @@
 - type: journal
   title: Enhancing Simulation Accuracy through Advanced Hazard Detection in Asynchronous
     Circuits
+  slug: tc09-enhancing-simulation-accuracy
   authors:
   - F. Shi
   - Y. Makris
@@ -7245,6 +7450,7 @@
   file: sources.yaml
 - type: conference
   title: Impact Analysis of Performance Faults in Modern Microprocessors
+  slug: iccd09-impact-analysis-performance-faults
   authors:
   - N. Karimi
   - M. Maniatakos
@@ -7277,6 +7483,7 @@
   file: sources.yaml
 - type: conference
   title: Post-Production Tuning in Analog and RF Devices
+  slug: techcon09-post-production-tuning
   authors:
   - N. Kupp
   - H. Huang
@@ -7306,6 +7513,7 @@
   file: sources.yaml
 - type: conference
   title: Experiences in Hardware Trojan Design and Implementation
+  slug: host09-hardware-trojan-design-implementation
   authors:
   - Y. Jin
   - N. Kupp
@@ -7343,6 +7551,7 @@
 - type: conference
   title: Instruction-Level Impact Comparison of RT- vs. Gate-Level Faults in a Modern
     Microprocessor Controller
+  slug: vts09-instruction-level-impact-comparison
   authors:
   - M. Maniatakos
   - N. Karimi
@@ -7379,6 +7588,7 @@
   file: sources.yaml
 - type: conference
   title: Enrichment of Limited Training Sets in Machine Learning-Based Analog/RF Test
+  slug: date09-enrichment-training-sets
   authors:
   - H-G. Stratigopoulos
   - S. Mir
@@ -7412,6 +7622,7 @@
   file: sources.yaml
 - type: journal
   title: Error Moderation in Low-Cost Machine Learning-Based Analog/RF Testing
+  slug: tcad08-error-moderation-analog-rf-testing
   authors:
   - H-G. D. Stratigopoulos
   - Y. Makris
@@ -7453,6 +7664,7 @@
 - type: journal
   title: A Novel Soft Error Rate (SER) Reduction Methodology through Addition of Gate-Level
     Functional Redundancy
+  slug: tr08-soft-error-rate-reduction
   authors:
   - S. Almukhaizim
   - Y. Makris
@@ -7484,6 +7696,7 @@
 - type: conference
   title: On the Correlation between Controller Faults and Instruction-Level Errors
     in a Modern Microprocessor
+  slug: itc08-controller-faults-instruction-level-errors
   authors:
   - N. Karimi
   - M. Maniatakos
@@ -7521,6 +7734,7 @@
 - type: conference
   title: Design and Evaluation of a Timestamp-Based Concurrent Error Detection Method
     (CED) in a Modern Microprocessor Controller
+  slug: dfts08-timestamp-based-error-detection
   authors:
   - M. Maniatakos
   - N. Karimi
@@ -7554,6 +7768,7 @@
 - type: conference
   title: On the Minimization of Potential Transient Errors and SER in Logic Circuits
     using SPFD
+  slug: iolts08-minimization-transient-errors
   authors:
   - S. Almukhaizim
   - Y. Makris
@@ -7587,6 +7802,7 @@
   file: sources.yaml
 - type: conference
   title: Hardware Trojan Detection using Path Delay Fingerprint
+  slug: host08-hardware-trojan-detection-path-delay
   authors:
   - Y. Jin
   - Y. Makris
@@ -7621,6 +7837,7 @@
 - type: conference
   title: Confidence Estimation in Non-RF to RF Correlation-Based Specification Test
     Compaction
+  slug: ets08-confidence-estimation-test-compaction
   authors:
   - N. Kupp
   - P. Drineas
@@ -7655,6 +7872,7 @@
   file: sources.yaml
 - type: conference
   title: A Statistical Approach to Characterizing and Testing Functionalized Nanowires
+  slug: vts08-testing-functionalized-nanowires
   authors:
   - J. Dardig
   - H-G. Stratigopoulos
@@ -7693,6 +7911,7 @@
   file: sources.yaml
 - type: conference
   title: Coping with Soft Errors in Asynchronous Burst-Mode Machines
+  slug: async08-coping-soft-errors
   authors:
   - S. Almukhaizim
   - F. Shi
@@ -7728,6 +7947,7 @@
   file: sources.yaml
 - type: journal
   title: Concurrent Error Detection Methods for Asynchronous Burst Mode Machines
+  slug: tc07-concurrent-error-detection-asynchronous
   authors:
   - S. Almukhaizim
   - Y. Makris
@@ -7772,6 +7992,7 @@
 - type: journal
   title: On the Identification of Modular Test Requirements for Low-Cost Hierarchical
     Test Path Construction
+  slug: integration07-modular-test-requirements
   authors:
   - Y. Makris
   - A. Orailoglu
@@ -7808,6 +8029,7 @@
   file: sources.yaml
 - type: conference
   title: 'Non-RF to RF Test Correlation Using Learning Machines: A Case Study'
+  slug: vts07-non-rf-rf-test-correlation
   authors:
   - H-G. D. Stratigopoulos
   - P. Drineas
@@ -7841,6 +8063,7 @@
   file: sources.yaml
 - type: book-chapter
   title: Circuit-Level Approaches to Soft Error Mitigation
+  slug: mk-soc-test-architectures07-circuit-level-soft-error-mitigation
   authors:
   - Y. Makris
   - section 8.4
@@ -7858,6 +8081,7 @@
   file: sources.yaml
 - type: journal
   title: An Adaptive Checker for the Fully Differential Analog Code
+  slug: jssc06-adaptive-checker-analog
   authors:
   - H-G. D. Stratigopoulos
   - Y. Makris
@@ -7886,6 +8110,7 @@
   file: sources.yaml
 - type: journal
   title: Entropy-Driven Parity Tree Selection for Low-Cost Concurrent Error Detection
+  slug: tcad06-entropy-driven-parity-tree
   authors:
   - S. Almukhaizim
   - P. Drineas
@@ -7921,6 +8146,7 @@
   file: sources.yaml
 - type: journal
   title: Concurrent Error Detection in Linear Analog Circuits
+  slug: tcad06-concurrent-error-detection-analog
   authors:
   - H-G. D. Stratigopoulos
   - Y. Makris
@@ -7947,6 +8173,7 @@
   file: sources.yaml
 - type: conference
   title: Testing Delay Faults in Asynchronous Handshake Circuits
+  slug: iccad06-testing-delay-faults
   authors:
   - F. Shi
   - Y. Makris
@@ -7977,6 +8204,7 @@
   file: sources.yaml
 - type: conference
   title: Seamless Integration of SER in Rewiring-Based Design Space Exploration
+  slug: itc06-seamless-integration-ser
   authors:
   - S. Almukhaizim
   - Y. Makris
@@ -8011,6 +8239,7 @@
 - type: conference
   title: Bridging the Accuracy of Functional and Machine-Learning-Based Mixed-Signal
     Testing
+  slug: vts06-bridging-accuracy-mixed-signal-testing
   authors:
   - H-G. D. Stratigopoulos
   - Y. Makris
@@ -8043,6 +8272,7 @@
   file: sources.yaml
 - type: conference
   title: A Transistor-Level Test Strategy for C2MOS MOUSETRAP Asynchronous Pipelines
+  slug: async06-transistor-level-test-mousetrap
   authors:
   - F. Shi
   - Y. Makris
@@ -8075,6 +8305,7 @@
   file: sources.yaml
 - type: conference
   title: Low-Overhead Testing of Delay Faults in High-Speed Asynchronous Pipelines
+  slug: async06-testing-delay-faults-asynchronous
   authors:
   - G. Gill
   - A. Agiwal
@@ -8110,6 +8341,7 @@
   file: sources.yaml
 - type: conference
   title: Berger-Code-Based Concurrent Error Detection in Asynchronous Burst-Mode Machines
+  slug: date06-berger-code-error-detection
   authors:
   - S. Almukhaizim
   - Y. Makris
@@ -8138,6 +8370,7 @@
   file: sources.yaml
 - type: journal
   title: Non-Linear Decision Boundaries for Testing Analog Circuits
+  slug: tcad05-non-linear-decision-boundaries
   authors:
   - H-G. D. Stratigopoulos
   - Y. Makris
@@ -8171,6 +8404,7 @@
   file: sources.yaml
 - type: journal
   title: Compaction-Based Concurrent Error Detection for Digital Circuits
+  slug: mej05-compaction-based-error-detection
   authors:
   - S. Almukhaizim
   - P. Drineas
@@ -8205,6 +8439,7 @@
   file: sources.yaml
 - type: conference
   title: Test Generation for Ultra-High-Speed Asynchronous Pipelines
+  slug: itc05-test-generation-asynchronous-pipelines
   authors:
   - F. Shi
   - Y. Makris
@@ -8240,6 +8475,7 @@
   file: sources.yaml
 - type: conference
   title: Constructive Derivation of Analog Specification Test Criteria
+  slug: vts05-analog-specification-test-criteria
   authors:
   - H-G. D. Stratigopoulos
   - Y. Makris
@@ -8268,6 +8504,7 @@
   file: sources.yaml
 - type: conference
   title: Generating Decision Regions in Analog Measurement Spaces
+  slug: glsvlsi05-decision-regions-analog
   authors:
   - H-G. D. Stratigopoulos
   - Y. Makris
@@ -8294,6 +8531,7 @@
   file: sources.yaml
 - type: conference
   title: Concurrent Error Detection in Asynchronous Burst-Mode Controllers
+  slug: date05-concurrent-error-detection-asynchronous
   authors:
   - S. Almukhaizim
   - Y. Makris
@@ -8324,6 +8562,7 @@
   file: sources.yaml
 - type: conference
   title: 'SPIN-PAC: Test Compaction for Speed-Independent Circuits'
+  slug: aspdac05-spin-pac
   authors:
   - F. Shi
   - Y. Makris
@@ -8350,6 +8589,7 @@
   file: sources.yaml
 - type: journal
   title: An Analog Checker with Input-Relative Tolerance for Duplicate Signals
+  slug: jetta04-analog-checker-input-relative-tolerance
   authors:
   - H-G. D. Stratigopoulos
   - Y. Makris
@@ -8377,6 +8617,7 @@
 - type: journal
   title: Enhancing Reliability of RTL Controller-Datapath Circuits via Invariant-Based
     Concurrent Test
+  slug: tr04-enhancing-reliability-rtl
   authors:
   - Y. Makris
   - I. Bayraktaroglu
@@ -8412,6 +8653,7 @@
   file: sources.yaml
 - type: conference
   title: 'SPIN-TEST: Automatic Test Pattern Generation for Speed-Independent Circuits'
+  slug: iccad04-spin-test
   authors:
   - F. Shi
   - Y. Makris
@@ -8443,6 +8685,7 @@
   file: sources.yaml
 - type: conference
   title: 'SPIN-SIM: Logic and Fault Simulation for Speed-Independent Circuits'
+  slug: itc04-spin-sim
   authors:
   - F. Shi
   - Y. Makris
@@ -8468,6 +8711,7 @@
   file: sources.yaml
 - type: conference
   title: Compiler-Based Frame Formation for Static Optimization
+  slug: iccd04-compiler-based-frame-formation
   authors:
   - F. Shi
   - S. Almukhaizim
@@ -8497,6 +8741,7 @@
   file: sources.yaml
 - type: conference
   title: Fault Simulation and Random Test Generation for Speed Independent Circuits
+  slug: glsvlsi04-fault-simulation-test-generation
   authors:
   - F. Shi
   - Y. Makris
@@ -8524,6 +8769,7 @@
   file: sources.yaml
 - type: conference
   title: Cost-Driven Selection of Parity Trees
+  slug: vts04-cost-driven-parity-trees
   authors:
   - S. Almukhaizim
   - P. Drineas
@@ -8556,6 +8802,7 @@
 - type: conference
   title: Concurrent Error Detection for Combinational and Sequential Logic via Output
     Compaction
+  slug: isqed04-concurrent-error-detection-output-compaction
   authors:
   - S. Almukhaizim
   - P. Drineas
@@ -8587,6 +8834,7 @@
   file: sources.yaml
 - type: conference
   title: On Concurrent Error Detection with Bounded Latency in FSMs
+  slug: date04-concurrent-error-detection-bounded-latency
   authors:
   - S. Almukhaizim
   - P. Drineas
@@ -8619,6 +8867,7 @@
   file: sources.yaml
 - type: workshop
   title: Roving Concurrent Error Detection for Logic Circuits
+  slug: natw04-roving-concurrent-error-detection
   authors:
   - S. Almukhaizim
   - P. Drineas
@@ -8635,6 +8884,7 @@
   file: sources.yaml
 - type: journal
   title: 'SPaRe: Selective Partial Replication for Concurrent Fault Detection in FSMs'
+  slug: tim03-spare
   authors:
   - P. Drineas
   - Y. Makris
@@ -8664,6 +8914,7 @@
   file: sources.yaml
 - type: conference
   title: Low-Cost Convolutional Code Based Concurrent Error Detection in FSMs
+  slug: dfts03-convolutional-code-error-detection
   authors:
   - K. Rokas
   - Y. Makris
@@ -8695,6 +8946,7 @@
 - type: conference
   title: Fault Tolerant Design of Combinational and Sequential Logic based on a Parity
     Check Code
+  slug: dfts03-fault-tolerant-design-parity
   authors:
   - S. Almukhaizim
   - Y. Makris
@@ -8724,6 +8976,7 @@
 - type: conference
   title: 'Cost-Effective Graceful Degradation in Speculative Processor Subsystems:
     The Branch Prediction Case'
+  slug: iccd03-graceful-degradation-branch-prediction
   authors:
   - S. Almukhaizim
   - T. Verdel
@@ -8753,6 +9006,7 @@
   file: sources.yaml
 - type: conference
   title: Independent Test Sequence Compaction through Integer Programming
+  slug: iccd03-independent-test-sequence-compaction
   authors:
   - P. Drineas
   - Y. Makris
@@ -8784,6 +9038,7 @@
   file: sources.yaml
 - type: conference
   title: Concurrent Error Detection in Linear Analog Circuits Using State Estimation
+  slug: itc03-concurrent-error-detection-state-estimation
   authors:
   - H-G. D. Stratigopoulos
   - Y. Makris
@@ -8802,6 +9057,7 @@
   file: sources.yaml
 - type: conference
   title: An Analog Checker with Input-Relative Tolerance for Duplicate Signals
+  slug: iolts03-analog-checker-input-relative-tolerance
   authors:
   - H-G. D. Stratigopoulos
   - Y. Makris
@@ -8831,6 +9087,7 @@
   file: sources.yaml
 - type: conference
   title: On Compaction-Based Concurrent Error Detection
+  slug: iolts03-compaction-based-error-detection
   authors:
   - S. Almukhaizim
   - P. Drineas
@@ -8861,6 +9118,7 @@
 - type: conference
   title: An Analog Checker with Dynamically Adjustable Error Threshold for Fully Differential
     Circuits
+  slug: vts03-analog-checker-adjustable-threshold
   authors:
   - H-G. D. Stratigopoulos
   - Y. Makris
@@ -8889,6 +9147,7 @@
   file: sources.yaml
 - type: conference
   title: Concurrent Fault Detection in Random Combinational Logic
+  slug: isqed03-concurrent-fault-detection
   authors:
   - P. Drineas
   - Y. Makris
@@ -8924,6 +9183,7 @@
 - type: conference
   title: Non-Intrusive Concurrent Error Detection in FSMs through State/Output Compaction
     and Monitoring via Parity Trees
+  slug: date03-non-intrusive-error-detection-fsms
   authors:
   - P. Drineas
   - Y. Makris
@@ -8954,6 +9214,7 @@
   file: sources.yaml
 - type: conference
   title: 'SPaRe: Selective Partial Replication for Concurrent Fault Detection in FSMs'
+  slug: vlsid03-spare
   authors:
   - P. Drineas
   - Y. Makris
@@ -8986,6 +9247,7 @@
   file: sources.yaml
 - type: workshop
   title: Fault Tolerant Design of Random Logic based on a Parity Check Code
+  slug: etw03-fault-tolerant-design-random-logic
   authors:
   - S. Almukhaizim
   - Y. Makris
@@ -9010,6 +9272,7 @@
   file: sources.yaml
 - type: workshop
   title: On the Compaction of Independent Test Sequences for Sequential Circuits
+  slug: etw03-compaction-independent-test-sequences
   authors:
   - P. Drineas
   - Y. Makris
@@ -9026,6 +9289,7 @@
 - type: journal
   title: Fast Hierarchical Test Path Construction for Circuits with DFT-Free Controller-Datapath
     Interface
+  slug: jetta02-fast-hierarchical-test-path
   authors:
   - Y. Makris
   - J. Collins
@@ -9061,6 +9325,7 @@
   file: sources.yaml
 - type: conference
   title: Non-Intrusive Design of Concurrently Self-Testable FSMs
+  slug: ats02-non-intrusive-self-testable-fsms
   authors:
   - P. Drineas
   - Y. Makris
@@ -9093,6 +9358,7 @@
   file: sources.yaml
 - type: conference
   title: Test Requirement Analysis for Low Cost Hierarchical Test Path Construction
+  slug: ats02-test-requirement-analysis
   authors:
   - Y. Makris
   - A. Orailoglu
@@ -9121,6 +9387,7 @@
 - type: conference
   title: 'Duplication-Based Concurrent Error Detection in Asynchronous Circuits: Shortcomings
     and Remedies'
+  slug: dfts02-duplication-based-error-detection
   authors:
   - T. Verdel
   - Y. Makris
@@ -9153,6 +9420,7 @@
   file: sources.yaml
 - type: workshop
   title: Reducing Hierarchical Test Path Cost via Modular Test Requirement Analysis
+  slug: etw02-reducing-hierarchical-test-path-cost
   authors:
   - Y. Makris
   - A. Orailoglu
@@ -9181,6 +9449,7 @@
   file: sources.yaml
 - type: workshop
   title: Non-Intrusive Design of Concurrently Self-Testable FSMs
+  slug: natw02-non-intrusive-self-testable-fsms
   authors:
   - P. Drineas
   - Y. Makris
@@ -9210,6 +9479,7 @@
   file: sources.yaml
 - type: conference
   title: Efficient Transparency Extraction and Utilization in Hierarchical Test
+  slug: vts01-transparency-extraction-hierarchical-test
   authors:
   - Y. Makris
   - V. Patel
@@ -9241,6 +9511,7 @@
   file: sources.yaml
 - type: workshop
   title: Test Requirement Analysis for Low Cost Hierarchical Test Path Construction
+  slug: wrtlt01-test-requirement-analysis
   authors:
   - Y. Makris
   - A. Orailoglu
@@ -9271,6 +9542,7 @@
 - type: conference
   title: Fast Hierarchical Test Path Construction for Controller-Datapath Circuits
     without DFT
+  slug: ats00-fast-hierarchical-test-path
   authors:
   - Y. Makris
   - J. Collins
@@ -9295,6 +9567,7 @@
   file: sources.yaml
 - type: conference
   title: How to Avoid Random Walks in Hierarchical Test Path Identification
+  slug: etw00-avoid-random-walks
   authors:
   - Y. Makris
   - J. Collins
@@ -9328,6 +9601,7 @@
 - type: conference
   title: Modular Test Generation and Concurrent Transparency-Based Test Translation
     Using Gate-Level ATPG
+  slug: cicc00-modular-test-generation
   authors:
   - Y. Makris
   - A. Orailoglu
@@ -9357,6 +9631,7 @@
   file: sources.yaml
 - type: conference
   title: Transparency-Based Hierarchical Test Generation for Modular RTL Designs
+  slug: iscas00-transparency-based-hierarchical-test
   authors:
   - Y. Makris
   - J. Collins
@@ -9388,6 +9663,7 @@
   file: sources.yaml
 - type: conference
   title: Invariance-Based On-Line Test for RTL Controller-Datapath Circuits
+  slug: vts00-invariance-based-on-line-test
   authors:
   - Y. Makris
   - I. Bayraktaroglu
@@ -9418,6 +9694,7 @@
   file: sources.yaml
 - type: workshop
   title: How to Avoid Random Walks in Hierarchical Test Path Identification
+  slug: etw00-avoid-random-walks-workshop
   authors:
   - Y. Makris
   - J. Collins
@@ -9448,6 +9725,7 @@
 - type: workshop
   title: Exploiting Off-Line Hierarchical Test Paths in Module Diagnosis and On-Line
     Test
+  slug: latw00-exploiting-hierarchical-test-paths
   authors:
   - Y. Makris
   - A. Orailoglu
@@ -9476,6 +9754,7 @@
   file: sources.yaml
 - type: journal
   title: RTL Test Justification and Propagation Analysis for Modular Designs
+  slug: jetta99-rtl-test-justification-propagation
   authors:
   - Y. Makris
   - A. Orailoglu
@@ -9509,6 +9788,7 @@
 - type: conference
   title: A Module Diagnosis and Design-for-Debug Methodology based on Hierarchical
     Test Paths
+  slug: dfts99-module-diagnosis-debug
   authors:
   - Y. Makris
   - A. Orailoglu
@@ -9542,6 +9822,7 @@
   file: sources.yaml
 - type: conference
   title: Property-Based Testability Analysis for Hierarchical RTL Designs
+  slug: icecs99-property-based-testability-analysis
   authors:
   - Y. Makris
   - A. Orailoglu
@@ -9574,6 +9855,7 @@
 - type: conference
   title: 'TRANSPARENT: A System for RTL Testability Analysis, DFT Guidance and Hierarchical
     Test Generation'
+  slug: cicc99-transparent
   authors:
   - Y. Makris
   - J. Collins
@@ -9604,6 +9886,7 @@
   file: sources.yaml
 - type: conference
   title: Channel-Based Behavioral Test Synthesis for Improved Module Reachability
+  slug: date99-channel-based-test-synthesis
   authors:
   - Y. Makris
   - A. Orailoglu
@@ -9634,6 +9917,7 @@
   file: sources.yaml
 - type: conference
   title: DFT Guidance Through RTL Test Justification and Propagation Analysis
+  slug: itc98-dft-guidance-rtl-test
   authors:
   - Y. Makris
   - A. Orailoglu
@@ -9660,6 +9944,7 @@
   file: sources.yaml
 - type: workshop
   title: Property-Based RTL Test Justification and Propagation Analysis
+  slug: itsw98-property-based-rtl-test
   authors:
   - Y. Makris
   - A. Orailoglu
