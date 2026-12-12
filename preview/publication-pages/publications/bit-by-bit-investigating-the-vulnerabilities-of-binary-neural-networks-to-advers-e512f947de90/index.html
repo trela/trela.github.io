@@ -34,7 +34,7 @@
 <title>Bit-by-Bit: Investigating the Vulnerabilities of Binary Neural Networks to Adversarial Bit Flipping | TRELA</title>
 <link rel="icon" href="/preview/publication-pages/images/icon.png">
 <meta name="title" content="Bit-by-Bit: Investigating the Vulnerabilities of Binary Neural Networks to Adversarial Bit Flipping | TRELA">
-<meta name="description" content="S. Kundu, S. Das, S. Karmakar, A. Raha, S. Kundu, Y. Makris, K. Basu. Transactions on Machine Learning Research, 2024.">
+<meta name="description" content="Binary Neural Networks (BNNs), operating with ultra-low precision weights, incur a significant reduction in storage and compute cost compared to the…">
 
 
   <meta name="robots" content="noindex">
@@ -43,14 +43,14 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="TRELA">
 <meta property="og:title" content="Bit-by-Bit: Investigating the Vulnerabilities of Binary Neural Networks to Adversarial Bit Flipping | TRELA">
-<meta property="og:description" content="S. Kundu, S. Das, S. Karmakar, A. Raha, S. Kundu, Y. Makris, K. Basu. Transactions on Machine Learning Research, 2024.">
+<meta property="og:description" content="Binary Neural Networks (BNNs), operating with ultra-low precision weights, incur a significant reduction in storage and compute cost compared to the…">
 <meta property="og:image" content="https://trela.github.io/preview/publication-pages/images/share.jpg">
 <meta property="og:image:alt" content="TRELA logo with a handshake and chip, and the text ‘TRELA / Trusted and RELiable Architectures Lab / UC San Diego’">
 <meta property="og:locale" content="en_US">
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Bit-by-Bit: Investigating the Vulnerabilities of Binary Neural Networks to Adversarial Bit Flipping | TRELA">
-<meta name="twitter:description" content="S. Kundu, S. Das, S. Karmakar, A. Raha, S. Kundu, Y. Makris, K. Basu. Transactions on Machine Learning Research, 2024.">
+<meta name="twitter:description" content="Binary Neural Networks (BNNs), operating with ultra-low precision weights, incur a significant reduction in storage and compute cost compared to the…">
 <meta name="twitter:image" content="https://trela.github.io/preview/publication-pages/images/share.jpg">
 <meta name="twitter:image:alt" content="TRELA logo with a handshake and chip, and the text ‘TRELA / Trusted and RELiable Architectures Lab / UC San Diego’">
 
@@ -59,6 +59,9 @@
 
 
   <meta name="citation_title" content="Bit-by-Bit: Investigating the Vulnerabilities of Binary Neural Networks to Adversarial Bit Flipping">
+  
+    <meta name="citation_abstract" content="Binary Neural Networks (BNNs), operating with ultra-low precision weights, incur a significant reduction in storage and compute cost compared to the traditional Deep Neural Networks (DNNs). However, vulnerability of such models against various hardware attacks are yet to be fully unveiled. Towards understanding the potential threat imposed on such highly efficient models, in this paper, we explore a novel adversarial attack paradigm pertaining to BNNs. In specific, we assume the attack to be executed during deployment phase, prior to inference, to achieve malicious intentions, via manipulation of accessible network parameters. We aim to accomplish a graceless degradation in BNN accuracy to a point, where the fully functional network can behave as a random output generator at best, thus subverting the confidence in the system. To this end, we propose an Outlier Gradient-based Evolutionary (OGE) attack, that learns injection of minimal amount of critical bit flips in the pre-trained binary network weights, to introduce classification errors in the inference execution. To the best of our knowledge, this is the first work that leverages the outlier gradient weights to orchestrate a hardware-based bit-flip attack, that is highly effective against the typically resilient low-quantization BNNs. Exhaustive evaluations on popular image recognition datasets including Fashion-MNIST, CIFAR10, GTSRB, and ImageNet demonstrate that, OGE can drop up to 68.1% of the test images mis-classification, by flipping as little as 150 binary weights, out of 10.3 millions in a BNN architecture.">
+  
   
     <meta name="citation_author" content="S. Kundu">
   
@@ -533,6 +536,22 @@
 
 
   <p><a href="https://personal.utdallas.edu/~yiorgos.makris/papers/tmlr24.pdf">Author copy (PDF)</a></p>
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2>Abstract</h2>
+  <p>Binary Neural Networks (BNNs), operating with ultra-low precision weights, incur a significant reduction in storage and compute cost compared to the traditional Deep Neural Networks (DNNs). However, vulnerability of such models against various hardware attacks are yet to be fully unveiled. Towards understanding the potential threat imposed on such highly efficient models, in this paper, we explore a novel adversarial attack paradigm pertaining to BNNs. In specific, we assume the attack to be executed during deployment phase, prior to inference, to achieve malicious intentions, via manipulation of accessible network parameters. We aim to accomplish a graceless degradation in BNN accuracy to a point, where the fully functional network can behave as a random output generator at best, thus subverting the confidence in the system. To this end, we propose an Outlier Gradient-based Evolutionary (OGE) attack, that learns injection of minimal amount of critical bit flips in the pre-trained binary network weights, to introduce classification errors in the inference execution. To the best of our knowledge, this is the first work that leverages the outlier gradient weights to orchestrate a hardware-based bit-flip attack, that is highly effective against the typically resilient low-quantization BNNs. Exhaustive evaluations on popular image recognition datasets including Fashion-MNIST, CIFAR10, GTSRB, and ImageNet demonstrate that, OGE can drop up to 68.1% of the test images mis-classification, by flipping as little as 150 binary weights, out of 10.3 millions in a BNN architecture.</p>
+  
+    <p><small>Abstract source: ML Anthology</small></p>
   </section>
 
 

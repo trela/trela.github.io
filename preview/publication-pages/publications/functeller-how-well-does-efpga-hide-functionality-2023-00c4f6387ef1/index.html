@@ -34,7 +34,7 @@
 <title>FuncTeller: How Well Does eFPGA Hide Functionality? | TRELA</title>
 <link rel="icon" href="/preview/publication-pages/images/icon.png">
 <meta name="title" content="FuncTeller: How Well Does eFPGA Hide Functionality? | TRELA">
-<meta name="description" content="Z. Han, M. Shayan, A. Dixit, M. Shihab, Y. Makris, JV Rajendran. in USENIX Security, 2023.">
+<meta name="description" content="Hardware intellectual property (IP) piracy is an emerging threat to the global supply chain. Correspondingly, various countermeasures aim to protect hardware…">
 
 
   <meta name="robots" content="noindex">
@@ -43,14 +43,14 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="TRELA">
 <meta property="og:title" content="FuncTeller: How Well Does eFPGA Hide Functionality? | TRELA">
-<meta property="og:description" content="Z. Han, M. Shayan, A. Dixit, M. Shihab, Y. Makris, JV Rajendran. in USENIX Security, 2023.">
+<meta property="og:description" content="Hardware intellectual property (IP) piracy is an emerging threat to the global supply chain. Correspondingly, various countermeasures aim to protect hardware…">
 <meta property="og:image" content="https://trela.github.io/preview/publication-pages/images/share.jpg">
 <meta property="og:image:alt" content="TRELA logo with a handshake and chip, and the text ‘TRELA / Trusted and RELiable Architectures Lab / UC San Diego’">
 <meta property="og:locale" content="en_US">
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="FuncTeller: How Well Does eFPGA Hide Functionality? | TRELA">
-<meta name="twitter:description" content="Z. Han, M. Shayan, A. Dixit, M. Shihab, Y. Makris, JV Rajendran. in USENIX Security, 2023.">
+<meta name="twitter:description" content="Hardware intellectual property (IP) piracy is an emerging threat to the global supply chain. Correspondingly, various countermeasures aim to protect hardware…">
 <meta name="twitter:image" content="https://trela.github.io/preview/publication-pages/images/share.jpg">
 <meta name="twitter:image:alt" content="TRELA logo with a handshake and chip, and the text ‘TRELA / Trusted and RELiable Architectures Lab / UC San Diego’">
 
@@ -59,6 +59,9 @@
 
 
   <meta name="citation_title" content="FuncTeller: How Well Does eFPGA Hide Functionality?">
+  
+    <meta name="citation_abstract" content="Hardware intellectual property (IP) piracy is an emerging threat to the global supply chain. Correspondingly, various countermeasures aim to protect hardware IPs, such as logic locking, camouflaging, and split manufacturing. However, these countermeasures cannot always guarantee IP security. A malicious attacker can access the layout/netlist of the hardware IP protected by these countermeasures and further retrieve the design. To eliminate/bypass these vulnerabilities, a recent approach redacts the design's IP to an embedded field-programmable gate array (eFPGA), disabling the attacker's access to the layout/netlist. eFPGAs can be programmed with arbitrary functionality. Without the bitstream, the attacker cannot recover the functionality of the protected IP. Consequently, state-of-the-art attacks are inapplicable to pirate the redacted hardware IP. In this paper, we challenge the assumed security of eFPGA-based redaction. We present an attack to retrieve the hardware IP with only black-box access to a programmed eFPGA. We observe the effect of modern electronic design automation (EDA) tools on practical hardware circuits and leverage the observation to guide our attack. Thus, our proposed method FuncTeller selects minterms to query, recovering the circuit function within a reasonable time. We demonstrate the effectiveness and efficiency of FuncTeller on multiple circuits, including academic benchmark circuits, Stanford MIPS processor, IBEX processor, Common Evaluation Platform GPS, and Cybersecurity Awareness Worldwide competition circuits. Our results show that FuncTeller achieves an average accuracy greater than 85% over these tested circuits retrieving the design's functionality.">
+  
   
     <meta name="citation_author" content="Z. Han">
   
@@ -531,6 +534,22 @@
 
 
   <p><a href="https://personal.utdallas.edu/~yiorgos.makris/papers/usenix23.pdf">Author copy (PDF)</a></p>
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2>Abstract</h2>
+  <p>Hardware intellectual property (IP) piracy is an emerging threat to the global supply chain. Correspondingly, various countermeasures aim to protect hardware IPs, such as logic locking, camouflaging, and split manufacturing. However, these countermeasures cannot always guarantee IP security. A malicious attacker can access the layout/netlist of the hardware IP protected by these countermeasures and further retrieve the design. To eliminate/bypass these vulnerabilities, a recent approach redacts the design's IP to an embedded field-programmable gate array (eFPGA), disabling the attacker's access to the layout/netlist. eFPGAs can be programmed with arbitrary functionality. Without the bitstream, the attacker cannot recover the functionality of the protected IP. Consequently, state-of-the-art attacks are inapplicable to pirate the redacted hardware IP. In this paper, we challenge the assumed security of eFPGA-based redaction. We present an attack to retrieve the hardware IP with only black-box access to a programmed eFPGA. We observe the effect of modern electronic design automation (EDA) tools on practical hardware circuits and leverage the observation to guide our attack. Thus, our proposed method FuncTeller selects minterms to query, recovering the circuit function within a reasonable time. We demonstrate the effectiveness and efficiency of FuncTeller on multiple circuits, including academic benchmark circuits, Stanford MIPS processor, IBEX processor, Common Evaluation Platform GPS, and Cybersecurity Awareness Worldwide competition circuits. Our results show that FuncTeller achieves an average accuracy greater than 85% over these tested circuits retrieving the design's functionality.</p>
+  
+    <p><small>Abstract source: OpenAlex</small></p>
   </section>
 
 
