@@ -34,7 +34,7 @@
 <title>Testing a Transistor-Level Programmable Fabric: Challenges and Solutions | TRELA</title>
 <link rel="icon" href="/preview/pr-7/images/icon.png">
 <meta name="title" content="Testing a Transistor-Level Programmable Fabric: Challenges and Solutions | TRELA">
-<meta name="description" content="A. Jain, T. Broadfoot, C. Sechen, Y. Makris. Proceedings of the IEEE VLSI Test Symposium (VTS), 2024.">
+<meta name="description" content="Test vector generation for a TRAnsistor-level Programmable (TRAP) fabric faces a number of feasibility and efficiency challenges. The former are caused by (i)…">
 
 
   <meta name="robots" content="noindex">
@@ -43,14 +43,14 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="TRELA">
 <meta property="og:title" content="Testing a Transistor-Level Programmable Fabric: Challenges and Solutions | TRELA">
-<meta property="og:description" content="A. Jain, T. Broadfoot, C. Sechen, Y. Makris. Proceedings of the IEEE VLSI Test Symposium (VTS), 2024.">
+<meta property="og:description" content="Test vector generation for a TRAnsistor-level Programmable (TRAP) fabric faces a number of feasibility and efficiency challenges. The former are caused by (i)…">
 <meta property="og:image" content="https://trela.github.io/preview/pr-7/images/share.jpg">
 <meta property="og:image:alt" content="TRELA logo with a handshake and chip, and the text ‘TRELA / Trusted and RELiable Architectures Lab / UC San Diego’">
 <meta property="og:locale" content="en_US">
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Testing a Transistor-Level Programmable Fabric: Challenges and Solutions | TRELA">
-<meta name="twitter:description" content="A. Jain, T. Broadfoot, C. Sechen, Y. Makris. Proceedings of the IEEE VLSI Test Symposium (VTS), 2024.">
+<meta name="twitter:description" content="Test vector generation for a TRAnsistor-level Programmable (TRAP) fabric faces a number of feasibility and efficiency challenges. The former are caused by (i)…">
 <meta name="twitter:image" content="https://trela.github.io/preview/pr-7/images/share.jpg">
 <meta name="twitter:image:alt" content="TRELA logo with a handshake and chip, and the text ‘TRELA / Trusted and RELiable Architectures Lab / UC San Diego’">
 
@@ -59,6 +59,9 @@
 
 
   <meta name="citation_title" content="Testing a Transistor-Level Programmable Fabric: Challenges and Solutions">
+  
+    <meta name="citation_abstract" content="Test vector generation for a TRAnsistor-level Programmable (TRAP) fabric faces a number of feasibility and efficiency challenges. The former are caused by (i) the use of bi-directional pass transistors, which are beyond the capabilities of commercial Automatic Test Pattern Generation (ATPG) tools, and (ii) the design specifics of TRAP, which result in certain stuck-at faults not being logically testable and calling for a quiescent current-based test solution instead. The latter are caused by the fact that ATPG tools are oblivious to (i) the difference between programming bits and regular inputs, which results in lengthy test application times, and (ii) the role that different modules in the architecture of TRAP play in establishing logic circuits, which results in lengthy unguided exploration of a very large functional space to establish appropriate vector justification and response propagation paths. To address these challenges, we explore an array of solutions including (i) employing TRAP instances where bi-directional transistors are replaced by uni-directional ones, (ii) generating custom IDDQ tests, (iii) expressing test application time as the optimization objective of an Integer Linear Program (ILP) formulation, and (iv) leveraging design knowledge, resulting in perfect stuck-at fault coverage of TRAP and an order-of-magnitude savings in test application time.">
+  
   
     <meta name="citation_author" content="A. Jain">
   
@@ -558,6 +561,15 @@
 
     
   </div>
+
+
+
+
+
+  <h2>Abstract</h2>
+  <p>Test vector generation for a TRAnsistor-level Programmable (TRAP) fabric faces a number of feasibility and efficiency challenges. The former are caused by (i) the use of bi-directional pass transistors, which are beyond the capabilities of commercial Automatic Test Pattern Generation (ATPG) tools, and (ii) the design specifics of TRAP, which result in certain stuck-at faults not being logically testable and calling for a quiescent current-based test solution instead. The latter are caused by the fact that ATPG tools are oblivious to (i) the difference between programming bits and regular inputs, which results in lengthy test application times, and (ii) the role that different modules in the architecture of TRAP play in establishing logic circuits, which results in lengthy unguided exploration of a very large functional space to establish appropriate vector justification and response propagation paths. To address these challenges, we explore an array of solutions including (i) employing TRAP instances where bi-directional transistors are replaced by uni-directional ones, (ii) generating custom IDDQ tests, (iii) expressing test application time as the optimization objective of an Integer Linear Program (ILP) formulation, and (iv) leveraging design knowledge, resulting in perfect stuck-at fault coverage of TRAP and an order-of-magnitude savings in test application time.</p>
+  
+    <p><small>Abstract source: OpenAlex</small></p>
   </section>
 
 

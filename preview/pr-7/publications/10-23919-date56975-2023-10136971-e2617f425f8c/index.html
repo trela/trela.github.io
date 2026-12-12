@@ -34,7 +34,7 @@
 <title>MANTIS: Machine Learning-Based Approximate Modeling of Redacted Integrated Circuits | TRELA</title>
 <link rel="icon" href="/preview/pr-7/images/icon.png">
 <meta name="title" content="MANTIS: Machine Learning-Based Approximate Modeling of Redacted Integrated Circuits | TRELA">
-<meta name="description" content="C. Sathe, Y. Makris, B. Carrion Schaefer. Proceedings of the IEEE Design Automation and Test in Europe (DATE), 2023.">
+<meta name="description" content="With most hardware (HW) design companies now relying on third parties to fabricate their integrated circuits (ICs) it is imperative to develop methods to…">
 
 
   <meta name="robots" content="noindex">
@@ -43,14 +43,14 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="TRELA">
 <meta property="og:title" content="MANTIS: Machine Learning-Based Approximate Modeling of Redacted Integrated Circuits | TRELA">
-<meta property="og:description" content="C. Sathe, Y. Makris, B. Carrion Schaefer. Proceedings of the IEEE Design Automation and Test in Europe (DATE), 2023.">
+<meta property="og:description" content="With most hardware (HW) design companies now relying on third parties to fabricate their integrated circuits (ICs) it is imperative to develop methods to…">
 <meta property="og:image" content="https://trela.github.io/preview/pr-7/images/share.jpg">
 <meta property="og:image:alt" content="TRELA logo with a handshake and chip, and the text ‘TRELA / Trusted and RELiable Architectures Lab / UC San Diego’">
 <meta property="og:locale" content="en_US">
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="MANTIS: Machine Learning-Based Approximate Modeling of Redacted Integrated Circuits | TRELA">
-<meta name="twitter:description" content="C. Sathe, Y. Makris, B. Carrion Schaefer. Proceedings of the IEEE Design Automation and Test in Europe (DATE), 2023.">
+<meta name="twitter:description" content="With most hardware (HW) design companies now relying on third parties to fabricate their integrated circuits (ICs) it is imperative to develop methods to…">
 <meta name="twitter:image" content="https://trela.github.io/preview/pr-7/images/share.jpg">
 <meta name="twitter:image:alt" content="TRELA logo with a handshake and chip, and the text ‘TRELA / Trusted and RELiable Architectures Lab / UC San Diego’">
 
@@ -59,6 +59,9 @@
 
 
   <meta name="citation_title" content="MANTIS: Machine Learning-Based Approximate Modeling of Redacted Integrated Circuits">
+  
+    <meta name="citation_abstract" content="With most hardware (HW) design companies now relying on third parties to fabricate their integrated circuits (ICs) it is imperative to develop methods to protect their Intellectual Property (IP). One popular approach is logic locking. One of the problems with traditional locking mechanisms is that the locking circuitry is built into the netlist that the (HW) design company delivers to the foundry which has now access to the entire design including the locking mechanism. This implies that they could potentially tamper with this circuitry or reverse engineer it to obtain the locking key. One relatively new approach that has been coined as hardware redaction is to map a portion of the design to an embedded FPGA (eFPGA). The bitstream of the eFPGA now acts as the locking key. In this case the fab receives the design without the bitstream and hence, cannot reverse engineer the functionality of the design. In this work we propose, to the best of our knowledge, the first attack on eFPGA HW redacted ICs by substituting the exact logic mapped onto the eFPGA by a synthesizable predictive model that replicates the behavior of the exact logic. This approach is particularly applicable in the context of approximate computing where hardware accelerators tolerate certain degrees of error at their outputs. One of the main issues addressed in this work is how to generate the training data to generate the synthesizable predictive model. For this we use SAT/SMT solvers as the potential attacker only has access to primary I0 of the IP. Experimental results for various degrees of maximum allowable output errors show that our proposed approach is very effective finding suitable predictive models.">
+  
   
     <meta name="citation_author" content="C. Sathe">
   
@@ -556,6 +559,15 @@
 
     
   </div>
+
+
+
+
+
+  <h2>Abstract</h2>
+  <p>With most hardware (HW) design companies now relying on third parties to fabricate their integrated circuits (ICs) it is imperative to develop methods to protect their Intellectual Property (IP). One popular approach is logic locking. One of the problems with traditional locking mechanisms is that the locking circuitry is built into the netlist that the (HW) design company delivers to the foundry which has now access to the entire design including the locking mechanism. This implies that they could potentially tamper with this circuitry or reverse engineer it to obtain the locking key. One relatively new approach that has been coined as hardware redaction is to map a portion of the design to an embedded FPGA (eFPGA). The bitstream of the eFPGA now acts as the locking key. In this case the fab receives the design without the bitstream and hence, cannot reverse engineer the functionality of the design. In this work we propose, to the best of our knowledge, the first attack on eFPGA HW redacted ICs by substituting the exact logic mapped onto the eFPGA by a synthesizable predictive model that replicates the behavior of the exact logic. This approach is particularly applicable in the context of approximate computing where hardware accelerators tolerate certain degrees of error at their outputs. One of the main issues addressed in this work is how to generate the training data to generate the synthesizable predictive model. For this we use SAT/SMT solvers as the potential attacker only has access to primary I0 of the IP. Experimental results for various degrees of maximum allowable output errors show that our proposed approach is very effective finding suitable predictive models.</p>
+  
+    <p><small>Abstract source: OpenAlex</small></p>
   </section>
 
 

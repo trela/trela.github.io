@@ -34,7 +34,7 @@
 <title>FREEDOM: FPGA-based Hardware Redaction Emulator | TRELA</title>
 <link rel="icon" href="/preview/pr-7/images/icon.png">
 <meta name="title" content="FREEDOM: FPGA-based Hardware Redaction Emulator | TRELA">
-<meta name="description" content="C. Sathe, Y. Makris, B. Carrion Schaefer. Proceedings of the International Symposium on Field-Programmable Custom Computing Machines (FCCM 2025).">
+<meta name="description" content="Most VLSI design companies are now fabless. This forces them to rely on complex international supply chains that can compromise their Intellectual Property…">
 
 
   <meta name="robots" content="noindex">
@@ -43,14 +43,14 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="TRELA">
 <meta property="og:title" content="FREEDOM: FPGA-based Hardware Redaction Emulator | TRELA">
-<meta property="og:description" content="C. Sathe, Y. Makris, B. Carrion Schaefer. Proceedings of the International Symposium on Field-Programmable Custom Computing Machines (FCCM 2025).">
+<meta property="og:description" content="Most VLSI design companies are now fabless. This forces them to rely on complex international supply chains that can compromise their Intellectual Property…">
 <meta property="og:image" content="https://trela.github.io/preview/pr-7/images/share.jpg">
 <meta property="og:image:alt" content="TRELA logo with a handshake and chip, and the text ‘TRELA / Trusted and RELiable Architectures Lab / UC San Diego’">
 <meta property="og:locale" content="en_US">
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="FREEDOM: FPGA-based Hardware Redaction Emulator | TRELA">
-<meta name="twitter:description" content="C. Sathe, Y. Makris, B. Carrion Schaefer. Proceedings of the International Symposium on Field-Programmable Custom Computing Machines (FCCM 2025).">
+<meta name="twitter:description" content="Most VLSI design companies are now fabless. This forces them to rely on complex international supply chains that can compromise their Intellectual Property…">
 <meta name="twitter:image" content="https://trela.github.io/preview/pr-7/images/share.jpg">
 <meta name="twitter:image:alt" content="TRELA logo with a handshake and chip, and the text ‘TRELA / Trusted and RELiable Architectures Lab / UC San Diego’">
 
@@ -59,6 +59,9 @@
 
 
   <meta name="citation_title" content="FREEDOM: FPGA-based Hardware Redaction Emulator">
+  
+    <meta name="citation_abstract" content="Most VLSI design companies are now fabless. This forces them to rely on complex international supply chains that can compromise their Intellectual Property (IP). One popular approach to address this is through logic locking [1], [2]. One of the problems with traditional locking mechanisms is that the locking circuitry is built into the netlist that the (HW) design company delivers to the foundry, which has now access to the entire design, including the locking mechanism [3]. This implies that they could potentially tamper with this circuitry or reverse engineer it to obtain the locking key. An alternative approach is to redact a portion of the hardware design by mapping it to an embedded FPGA (eFPGA). The unprogrammed design is then sent to be fabricated at an untrusted fab, which can now not reverse engineer the design because they do not have the bitstream configuration that makes the entire chip operate correctly. The bitstream acts in this case as the locking key. Hardware redaction is nevertheless not 100% secure, and different attacks have already been proposed [4]. The main problem with most of these attacks is that they require long simulation times, but in reality, when applied to the actual hardware, are executed much faster. Thus, in this work, we propose an open-source FPGA-based hardware redaction framework to speed up new attacks with the ultimate goal of learning how to build more robust hardware redaction systems. The framework is composed of an automated ASIC and FPGA partitioning tool, the mapping of these parts onto a low-cost FPGA board (Terasic DE10-SoC[5]) and a library of software APIs that run on the embedded processor of the FPGA in order to launch attacks onto the redacted systems mapped onto the FPGA fabric. The experimental results show that the emulation platform is orders of magnitude faster than a pure simulation-based approach while also scaling much better. The entire platform is available online at https://github.com/chaitalisathe/FREEDOM.">
+  
   
     <meta name="citation_author" content="C. Sathe">
   
@@ -527,6 +530,22 @@
 
 
   <p><a href="https://doi.org/10.1109/fccm62733.2025.00027">Publisher page (DOI)</a></p>
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2>Abstract</h2>
+  <p>Most VLSI design companies are now fabless. This forces them to rely on complex international supply chains that can compromise their Intellectual Property (IP). One popular approach to address this is through logic locking [1], [2]. One of the problems with traditional locking mechanisms is that the locking circuitry is built into the netlist that the (HW) design company delivers to the foundry, which has now access to the entire design, including the locking mechanism [3]. This implies that they could potentially tamper with this circuitry or reverse engineer it to obtain the locking key. An alternative approach is to redact a portion of the hardware design by mapping it to an embedded FPGA (eFPGA). The unprogrammed design is then sent to be fabricated at an untrusted fab, which can now not reverse engineer the design because they do not have the bitstream configuration that makes the entire chip operate correctly. The bitstream acts in this case as the locking key. Hardware redaction is nevertheless not 100% secure, and different attacks have already been proposed [4]. The main problem with most of these attacks is that they require long simulation times, but in reality, when applied to the actual hardware, are executed much faster. Thus, in this work, we propose an open-source FPGA-based hardware redaction framework to speed up new attacks with the ultimate goal of learning how to build more robust hardware redaction systems. The framework is composed of an automated ASIC and FPGA partitioning tool, the mapping of these parts onto a low-cost FPGA board (Terasic DE10-SoC[5]) and a library of software APIs that run on the embedded processor of the FPGA in order to launch attacks onto the redacted systems mapped onto the FPGA fabric. The experimental results show that the emulation platform is orders of magnitude faster than a pure simulation-based approach while also scaling much better. The entire platform is available online at https://github.com/chaitalisathe/FREEDOM.</p>
+  
+    <p><small>Abstract source: OpenAlex</small></p>
   </section>
 
 
