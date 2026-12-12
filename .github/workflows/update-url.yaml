@@ -36,7 +36,7 @@ jobs:
             const find = /\*\*\[.*\]\(.*\)\*\*/;
             const host = "${{ steps.pages.outputs.host }}";
             const path = "${{ steps.pages.outputs.base_path }}";
-            const url = "${{ steps.pages.outputs.base_url }}";
+            const url = "${{ steps.pages.outputs.base_url }}".replace(/^http:\/\//, "https://");
             const replace = `**[${host}${path}](${url})**`;
             if (contents.match(find))
               contents = contents.replace(find, replace);

@@ -38,7 +38,7 @@ jobs:
         if: github.event.action != 'closed'
         # runs potentially untrusted code
         run: |
-          JEKYLL_ENV=production bundle exec jekyll build --baseurl "${{ steps.pages.outputs.base_path || '' }}/preview/pr-${{ github.event.number }}"
+          JEKYLL_ENV=production bundle exec jekyll build --config _config.yaml,_config.preview.yaml --baseurl "${{ steps.pages.outputs.base_path || '' }}/preview/pr-${{ github.event.number }}"
 
       - name: Save preview artifact
         run: |

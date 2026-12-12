@@ -11,6 +11,11 @@ on:
 env:
   PREVIEWS_FOLDER: preview
 
+# share one queue with the other workflows that commit to gh-pages
+concurrency:
+  group: gh-pages-deploy
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
@@ -31,10 +36,6 @@ jobs:
       - name: Get Pages URL
         id: pages
         uses: actions/configure-pages@v6
-
-      - name: Set root URL
-        run: |
-          printf "\n\nurl: ${{ steps.pages.outputs.origin }}" >> _config.yaml
 
       - name: Build live version of site
         run: |

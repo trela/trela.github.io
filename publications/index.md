@@ -1,5 +1,6 @@
 ---
 title: Publications
+description: Search TRELA's publications by title, author, venue, or year, with links to papers and available code, datasets, and trained models.
 nav:
   order: 2
   tooltip: Papers, code, datasets and models

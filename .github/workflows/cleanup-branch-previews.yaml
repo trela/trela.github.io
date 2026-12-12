@@ -1,0 +1,68 @@
+name: cleanup-branch-previews
+run-name: Reconcile branch previews
+
+on:
+  delete:
+  push:
+    branches: [main]
+
+permissions: {}
+
+# share one queue with the other workflows that commit to gh-pages
+concurrency:
+  group: gh-pages-deploy
+  cancel-in-progress: false
+
+jobs:
+  cleanup-branch-previews:
+    if: github.event_name != 'delete' || github.event.ref_type == 'branch'
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      # The cleanup uses only Pages files and the repository's current branch refs.
+      - name: Checkout Pages branch
+        uses: actions/checkout@v7
+        with:
+          ref: gh-pages
+
+      - name: Remove previews without a matching branch
+        env:
+          LC_ALL: C
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898208+github-actions[bot]@users.noreply.github.com'
+          shopt -s nullglob dotglob
+
+          # A concurrent deploy may advance gh-pages. Refresh both sets of refs before retrying.
+          for attempt in 1 2 3; do
+            git fetch --depth 1 origin refs/heads/gh-pages
+            git reset --hard FETCH_HEAD
+            [[ -d preview && ! -L preview ]] || exit 0
+
+            heads=$(git ls-remote --heads origin)
+            declare -A active_slugs=()
+            while IFS=$'\t' read -r _ ref; do
+              [[ "$ref" == refs/heads/* ]] || continue
+              branch=${ref#refs/heads/}
+              # Use the same mapping as on-branch-push.yaml.
+              slug=${branch//[^A-Za-z0-9._-]/-}
+              active_slugs[$slug]=1
+            done <<< "$heads"
+
+            for folder in preview/*; do
+              [[ -d "$folder" && ! -L "$folder" ]] || continue
+              slug=${folder#preview/}
+              [[ "$slug" =~ ^[A-Za-z0-9._-]+$ && "$slug" != . && "$slug" != .. && "$slug" != pr-* ]] || continue
+              [[ -z "${active_slugs[$slug]:-}" ]] || continue
+              echo "Removing $folder"
+              git rm -rq -- "$folder"
+            done
+
+            git diff --cached --quiet && exit 0
+            git commit -m 'Remove stale branch previews'
+            if git push origin HEAD:refs/heads/gh-pages; then exit 0; fi
+          done
+
+          echo 'Could not update gh-pages after three attempts.' >&2
+          exit 1

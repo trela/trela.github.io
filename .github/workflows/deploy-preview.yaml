@@ -8,6 +8,11 @@ on:
     types:
       - completed
 
+# share one queue with the other workflows that commit to gh-pages
+concurrency:
+  group: gh-pages-deploy
+  cancel-in-progress: false
+
 permissions:
   actions: read
   contents: write
@@ -35,7 +40,7 @@ jobs:
             const { PREVIEWS_FOLDER } = process.env;
             const { owner, repo } = context.repo;
             // get all closed PRs
-            const prs = (await github.rest.pulls.list({ owner, repo, state: "closed" })).data;
+            const prs = await github.paginate(github.rest.pulls.list, { owner, repo, state: "closed", per_page: 100 });
             // remove their folders
             for (const { number } of prs)
               await rm(`${PREVIEWS_FOLDER}/pr-${number}`, { recursive: true, force: true });
