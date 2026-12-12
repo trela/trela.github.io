@@ -1,4 +1,5 @@
 ---
+title: "TRELA: Trusted and RELiable Architectures Lab at UC San Diego"
 ---
 
 # Building chips you can trust

@@ -1,4 +1,4 @@
-Visit **[trela.github.io](http://trela.github.io)** 🚀
+Visit **[trela.github.io](https://trela.github.io)** 🚀
 
 # TRELA Lab website
 
@@ -96,9 +96,9 @@ Automatic syncing would need platform API access: an Instagram Business or Creat
 
 ## Branches and previews
 
-- `main` is the live site: every push to `main` rebuilds and deploys it.
-- Any other branch is published as a preview at `https://trela.github.io/preview/<branch>/` on every push, so changes can be reviewed before merging. Delete a preview by removing its folder from the `gh-pages` branch.
-- Pull requests into `main` also get their own preview at `/preview/pr-<number>/`.
+- Every push to `main` rebuilds and deploys the live site.
+- Feature branches are published at `https://trela.github.io/preview/<slug>/` on push. The slug replaces characters outside `A–Z`, `a–z`, `0–9`, `.`, `_`, and `-` with `-`. The `pr-` prefix is reserved for pull request previews at `/preview/pr-<number>/`.
+- Preview pages are marked `noindex`. Pull request previews are removed when the PR closes. When a branch is deleted and on every push to `main`, branch preview folders whose slug matches no remaining branch are removed automatically.
 
 ## Previewing locally
 

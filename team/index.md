@@ -1,5 +1,6 @@
 ---
 title: Team
+description: Meet TRELA's students, researchers, and alumni in electrical engineering, computer engineering, and computer science.
 nav:
   order: 3
   tooltip: People and alumni
