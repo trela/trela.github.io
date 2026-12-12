@@ -34,7 +34,7 @@ Add an entry near the top of `_data/sources.yaml`, in date order:
     - Y. Makris
   publisher: Proceedings of the IEEE VLSI Test Symposium (VTS)
   date: '2026-01-01'          # only the year is shown
-  link: https://doi.org/10.1109/xxxx   # where the title points
+  link: https://doi.org/10.1109/xxxx   # publisher page or author copy
   award: Best Paper Award     # optional
   buttons:
     - type: doi
@@ -51,9 +51,22 @@ Add an entry near the top of `_data/sources.yaml`, in date order:
     - conference
 ```
 
-On every push, GitHub Actions copies `_data/sources.yaml` into `_data/citations.yaml`, which the site renders.
+GitHub Actions generates `_data/citations.yaml` from `_data/sources.yaml` and `_data/sources-synced.yaml`.
 To have the citation filled in automatically from a DOI, add `id: doi:10.xxxx/yyyy` to the entry.
 Hand-written fields always override the automatic ones.
+
+### Publication URLs
+
+Jekyll builds a page at `/publications/<slug>/` for every citation. The default slug starts with
+the normalized DOI, or the normalized title and year for a publication without a DOI. The prefix
+uses lowercase ASCII letters, digits, and hyphens and is limited to 80 characters. Every derived slug
+ends in a 12-character SHA-256 fingerprint of the DOI, title, year, type, and venue. This distinguishes
+records that share a DOI or title and keeps existing URLs stable as records are added or reordered.
+
+To pin a URL, set `slug: your-slug` on the entry in `_data/sources.yaml` or `_data/sources-synced.yaml`.
+Use only lowercase letters, digits, and hyphens. The monthly sync and citation generator preserve
+this field. The build fails if a slug is invalid or two records would use the same slug. Before changing
+an identity field, such as adding a DOI to an existing publication, pin its current slug to keep its URL.
 
 ### Automatic publication sync
 

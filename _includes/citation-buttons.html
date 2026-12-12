@@ -1,0 +1,24 @@
+{% assign buttons = include.buttons %}
+{% if include.skip_link and include.skip_link != "" %}
+  {% assign buttons = buttons | where_exp: "button", "button.link != include.skip_link" %}
+{% endif %}
+
+{% assign source_link = include.source_link | default: nil %}
+{% assign source_button = buttons | where: "link", source_link | first %}
+{% if buttons.size > 0 or source_link %}
+  <div class="citation-buttons">
+    {% if source_link and source_button == nil %}
+      {% include button.html type="external" text=include.source_label link=source_link style="bare" %}
+    {% endif %}
+    {% for button in buttons %}
+      {%
+        include button.html
+        type=button.type
+        icon=button.icon
+        text=button.text
+        link=button.link
+        style="bare"
+      %}
+    {% endfor %}
+  </div>
+{% endif %}

@@ -18,6 +18,9 @@
   {% if description == "" %}
     {% assign description = page.excerpt | strip_html | normalize_whitespace | truncatewords: 28 %}
   {% endif %}
+{% elsif page.layout == "paper" %}
+  {% assign og_type = "article" %}
+  {% assign paper = page.paper %}
 {% endif %}
 
 {% if path == "/" or title == nil or title == "" %}
@@ -77,10 +80,34 @@
   {% endif %}
 {% endif %}
 
+{% if page.layout == "paper" %}
+  <meta name="citation_title" content="{{ title | xml_escape }}">
+  {% for author in page.authors %}
+    <meta name="citation_author" content="{{ author.name | xml_escape }}">
+  {% endfor %}
+  {% if page.year %}
+    <meta name="citation_publication_date" content="{{ page.year }}">
+  {% endif %}
+  {% if paper.publisher and paper.publisher != "" %}
+    {% if paper.type == "journal" %}
+      <meta name="citation_journal_title" content="{{ paper.publisher | xml_escape }}">
+    {% elsif paper.type == "conference" or paper.type == "workshop" %}
+      <meta name="citation_conference_title" content="{{ paper.publisher | xml_escape }}">
+    {% endif %}
+  {% endif %}
+  {% if paper.doi and paper.doi != "" %}
+    <meta name="citation_doi" content="{{ paper.doi | xml_escape }}">
+  {% endif %}
+  {% assign pdf = paper.buttons | where_exp: "button", "button.type == 'pdf' and button.link and button.link != ''" | first %}
+  {% if pdf %}
+    <meta name="citation_pdf_url" content="{{ pdf.link | absolute_url | xml_escape }}">
+  {% endif %}
+{% endif %}
+
 {% unless site.preview or page.noindex %}
   {% assign lab_id = site.url | append: "/#lab" %}
   {% assign logo = site.logo | absolute_url %}
-  <script type="application/ld+json">
+  {% capture structured_data %}
     {
       "@context": "https://schema.org",
       {% if path == "/" %}
@@ -127,6 +154,28 @@
         {% if profiles != "" %}
           "sameAs": [{{ profiles }}],
         {% endif %}
+      {% elsif page.layout == "paper" %}
+        "@type": "ScholarlyArticle",
+        "name": {{ title | jsonify }},
+        "author": [
+          {% for author in page.authors %}
+            { "@type": "Person", "name": {{ author.name | jsonify }} }{% unless forloop.last %},{% endunless %}
+          {% endfor %}
+        ],
+        {% if page.year %}
+          "datePublished": {{ page.year | jsonify }},
+        {% endif %}
+        {% if paper.publisher and paper.publisher != "" %}
+          {% if paper.type == "journal" %}
+            "isPartOf": { "@type": "Periodical", "name": {{ paper.publisher | jsonify }} },
+          {% else %}
+            "isPartOf": {{ paper.publisher | jsonify }},
+          {% endif %}
+        {% endif %}
+        {% if paper.doi and paper.doi != "" %}
+          "identifier": { "@type": "PropertyValue", "propertyID": "DOI", "value": {{ paper.doi | jsonify }} },
+          "sameAs": {{ paper.doi | prepend: "https://doi.org/" | jsonify }},
+        {% endif %}
       {% else %}
         "@type": "WebSite",
         "name": {{ title | default: site.title | jsonify }},
@@ -134,7 +183,8 @@
       {% endif %}
       "url": {{ canonical | jsonify }}
     }
-  </script>
+  {% endcapture %}
+  <script type="application/ld+json">{{ structured_data | replace: "<", '\u003c' }}</script>
 {% endunless %}
 
 <link rel="alternate" type="application/rss+xml" href="{{ 'feed.xml' | absolute_url | xml_escape }}">
